@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "framework": "nextjs",
+  "regions": ["iad1"],
+  "build": {
+    "env": {
+      "NODE_OPTIONS": "--max-old-space-size=512"
+    }
+  },
+  "functions": {
+    "app/api/shadowwar-stream/route.ts": {
+      "memory": 512,
+      "maxDuration": 300
+    }
+  }
+}
