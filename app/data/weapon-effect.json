@@ -8326,6 +8326,87 @@
     ]
   },
   {
+    "id": "wpn_602",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "critical_increase",
+        "effect_name": "Increase Critical Chance",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 10,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 25,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_605",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "purify_increase",
+        "effect_name": "Increase Purify",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 5,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 15,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_607",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "damage_increase",
+        "effect_name": "Increase Damage",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 15,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 40,
+        "chance": 100
+      }
+    ]
+  },
+  {
     "id": "wpn_2001",
     "effects": [
       {
@@ -9877,7 +9958,7 @@
         "passive": true,
         "type": "Buff",
         "target": "self",
-        "effect": "rewind",
+        "effect": "reduce_cd",
         "effect_name": "Rewind",
         "duration": 0,
         "calc_type": "number",
@@ -9904,7 +9985,7 @@
         "passive": true,
         "type": "Buff",
         "target": "self",
-        "effect": "rewind",
+        "effect": "reduce_cd",
         "effect_name": "Rewind",
         "duration": 0,
         "calc_type": "number",
@@ -17259,6 +17340,44 @@
     ]
   },
   {
+    "id": "wpn_2327",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "disperse",
+        "effect_name": "Disperse",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 12,
+        "chance": 12
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "max_hp_increase",
+        "effect_name": "Increase Max HP",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 1150,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 35,
+        "chance": 100
+      }
+    ]
+  },
+  {
     "id": "wpn_2328",
     "effects": [
       {
@@ -19497,6 +19616,935 @@
     ]
   },
   {
+    "id": "wpn_2400",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "frostbite",
+        "effect_name": "Frostbite",
+        "duration": 3,
+        "calc_type": "percent",
+        "amount": 5,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "dodge_increase",
+        "effect_name": "Increase Dodge Chance",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 10,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 35,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_2401",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "hp_cp_recover",
+        "effect_name": "Recover HP CP",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 3,
+        "amount_cp": 3,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "damage_increase",
+        "effect_name": "Increase Damage",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 280,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 35,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_2402",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "damage_increase",
+        "effect_name": "Increase Damage",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 400,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "damage_reduce",
+        "effect_name": "Reduce Damage",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 40,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 50,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_2403",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "purify_increase",
+        "effect_name": "Increase Purify Chance",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 6,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 20,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_2404",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "damage_reduce",
+        "effect_name": "Reduce Damage",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 300,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 35,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_2405",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "kill_instant_under",
+        "effect_name": "Instan Kill",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 5,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 20,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_2406",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "disperse",
+        "effect_name": "Disperse",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 15,
+        "chance": 15
+      }
+    ]
+  },
+  {
+    "id": "wpn_2407",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "hp_recover",
+        "effect_name": "Recover HP",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 200,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 30,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_2408",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "cp_recover",
+        "effect_name": "Recover CP",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 200,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 30,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_2409",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "kill_instant_under",
+        "effect_name": "Instan Kill",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 10,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 30,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_2410",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "insta_reduce_max_hp",
+        "effect_name": "Reduce HP",
+        "duration": 0,
+        "calc_type": "percent",
+        "reduce_type": "MAX",
+        "amount": 5,
+        "chance": 45
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 30,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_2411",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "kill_instant_under",
+        "effect_name": "Instan Kill",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 8,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "damage_increase",
+        "effect_name": "Increase Damage",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 340,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 45,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_2412",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "burning",
+        "effect_name": "Burning",
+        "duration": 1,
+        "calc_type": "percent",
+        "amount": 6,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 30,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_2413",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "damage_increase",
+        "effect_name": "Increase Damage",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 650,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 40,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_2414",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "mortal",
+        "effect_name": "Increase Critical Damage",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 25,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 30,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_2415",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "blind",
+        "effect_name": "Blind",
+        "duration": 2,
+        "calc_type": "percent",
+        "amount": 15,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 38,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_2416",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "damage_reduce",
+        "effect_name": "Reduce Damage",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 10,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "hp_recover",
+        "effect_name": "Recover HP",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 35,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_2417",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "burn",
+        "effect_name": "Burn",
+        "duration": 2,
+        "calc_type": "percent",
+        "amount": 8,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "max_hp_increase",
+        "effect_name": "Increase Max HP",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 1000,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 42,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_2418",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "burn",
+        "effect_name": "Burn",
+        "duration": 2,
+        "calc_type": "number",
+        "amount": 400,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "recover_hp_debuff",
+        "effect_name": "Recover HP",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 14,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 40,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_2419",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "burn",
+        "effect_name": "Burn",
+        "duration": 4,
+        "calc_type": "percent",
+        "amount": 8,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "kill_instant_under",
+        "effect_name": "Instan Kill",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 12,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 45,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_2420",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "hp_cp_recover",
+        "effect_name": "Recover HP CP",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 100,
+        "amount_cp": 100,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 10,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_2421",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "chaos",
+        "effect_name": "Chaos",
+        "duration": 2,
+        "calc_type": "",
+        "amount": 0,
+        "chance": 5
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "hp_recover",
+        "effect_name": "Recover HP",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 25,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_2422",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "disperse",
+        "effect_name": "Disperse",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 10,
+        "chance": 10
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "damage_increase",
+        "effect_name": "Increase Damage",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 200,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 30,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_8070",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "reduce_cp_cost",
+        "effect_name": "Reduce CP Cost",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 50,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "reduce_cd",
+        "effect_name": "Rewind",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 1,
+        "chance": 20
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 35,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_2423",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "reduce_cp_cost",
+        "effect_name": "Reduce CP Cost",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 25,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "reduce_cd",
+        "effect_name": "Rewind",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 1,
+        "chance": 10
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 30,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_2424",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 26,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_2425",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "purify_increase",
+        "effect_name": "Increase Purify Chance",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 8,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "recover_hp_after_purify",
+        "effect_name": "Recover HP",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 8,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "recover_cp_after_purify",
+        "effect_name": "Recover CP",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 8,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 35,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_2426",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "damage_increase",
+        "effect_name": "Increase Damage",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 5,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 60,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_2427",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "dodge_damage_bonus",
+        "effect_name": "Strengthen",
+        "duration": 1,
+        "calc_type": "percent",
+        "amount": 100,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "dodge_increase",
+        "effect_name": "Increase Dodge",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 14,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 44,
+        "chance": 100
+      }
+    ]
+  },
+  {
     "id": "wpn_4001",
     "effects": [
       {
@@ -20635,6 +21683,120 @@
         "duration": 0,
         "calc_type": "number",
         "amount": 20,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_4037",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "mortal",
+        "effect_name": "Increase Critical Damage",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 10,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "concentration_when_crit",
+        "effect_name": "Concentration",
+        "duration": 2,
+        "calc_type": "percent",
+        "amount": 15,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 35,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_4038",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "rewind",
+        "effect_name": "Rewind",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 1,
+        "chance": 25
+      },
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "blind",
+        "effect_name": "Blind",
+        "duration": 2,
+        "calc_type": "percent",
+        "amount": 15,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 35,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_4039",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "dodge_increase",
+        "effect_name": "Increase Dodge",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 6,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "agility_increase",
+        "effect_name": "Increase Agility",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 1,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 35,
         "chance": 100
       }
     ]
@@ -23038,7 +24200,7 @@
         "passive": true,
         "type": "Buff",
         "target": "self",
-        "effect": "rewind",
+        "effect": "reduce_cd",
         "effect_name": "Rewind",
         "duration": 0,
         "calc_type": "number",
@@ -23237,7 +24399,7 @@
         "effect_name": "Recover CP",
         "duration": 0,
         "calc_type": "percent",
-        "amount": 5,
+        "amount": 7,
         "chance": 100
       },
       {
@@ -23248,7 +24410,72 @@
         "effect_name": "Increase Accuracy",
         "duration": 0,
         "calc_type": "number",
-        "amount": 45,
+        "amount": 40,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_6083",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "chaos",
+        "effect_name": "Chaos",
+        "duration": 1,
+        "calc_type": "",
+        "amount": 0,
+        "chance": 15
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 40,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_6084",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "reduce_cp_cost",
+        "effect_name": "Reduce CP Cost",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 20,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "absorb_damage_to_cp",
+        "effect_name": "Recover CP",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 25,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 40,
         "chance": 100
       }
     ]
@@ -23840,6 +25067,123 @@
         "duration": 0,
         "calc_type": "number",
         "amount": 55,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_7016",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "burn",
+        "effect_name": "Burn",
+        "duration": 2,
+        "calc_type": "percent",
+        "amount": 12,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "damage_reduce",
+        "effect_name": "Reduce Damage",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 30,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 46,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_7017",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "insta_reduce_max_hp",
+        "effect_name": "Reduce HP",
+        "duration": 0,
+        "calc_type": "percent",
+        "reduce_type": "MAX",
+        "amount": 4,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "drain_hp_with_attack",
+        "effect_name": "Drain HP",
+        "reduce_type": "CURRENT",
+        "duration": 1,
+        "calc_type": "percent",
+        "amount": 1,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 40,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_7018",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "cp_shield_weapon",
+        "effect_name": "CP Shield",
+        "duration": 1,
+        "calc_type": "percent",
+        "amount": 40,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "recover_hp_cp_buff",
+        "effect_name": "Recover HP CP",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 10,
+        "amount_cp": 10,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 50,
         "chance": 100
       }
     ]
@@ -24743,7 +26087,7 @@
         "passive": true,
         "type": "Buff",
         "target": "self",
-        "effect": "rewind",
+        "effect": "reduce_cd",
         "effect_name": "Rewind",
         "duration": 0,
         "calc_type": "number",
@@ -26250,7 +27594,7 @@
         "passive": true,
         "type": "Buff",
         "target": "self",
-        "effect": "rewind",
+        "effect": "reduce_cd",
         "effect_name": "Rewind",
         "duration": 0,
         "calc_type": "number",
@@ -26498,6 +27842,512 @@
         "duration": 0,
         "calc_type": "number",
         "amount": 44,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_8078",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "disperse",
+        "effect_name": "Disperse",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 30,
+        "chance": 30
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "rewind",
+        "effect_name": "Rewind",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 1,
+        "chance": 30
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 35,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_8079",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "inflict_bleeding",
+        "effect_name": "Bleeding",
+        "duration": 1,
+        "calc_type": "percent",
+        "amount": 40,
+        "chance": 35
+      },
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "insta_reduce_max_hp",
+        "effect_name": "Reduce HP",
+        "duration": 0,
+        "calc_type": "percent",
+        "reduce_type": "CURRENT",
+        "amount": 10,
+        "chance": 70
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 33,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_8080",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "chaos",
+        "effect_name": "Chaos",
+        "duration": 1,
+        "calc_type": "",
+        "amount": 0,
+        "chance": 10
+      },
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "inflict_restriction",
+        "effect_name": "Restriction",
+        "duration": 1,
+        "calc_type": "",
+        "amount": 0,
+        "chance": 15
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 35,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_8081",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "cp_shield_weapon",
+        "effect_name": "CP Shield",
+        "duration": 1,
+        "calc_type": "percent",
+        "amount": 33,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "burn",
+        "effect_name": "Burn",
+        "duration": 2,
+        "calc_type": "percent",
+        "amount": 6,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 40,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_8082",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "agility_increase",
+        "effect_name": "Increase Agility",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 3,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "kill_instant_under",
+        "effect_name": "Instan Kill",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 16,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 45,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_8083",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "mortal",
+        "effect_name": "Increase Critical Damage",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 700,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "critical_increase",
+        "effect_name": "Increase Critical Chance",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 18,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 37,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_8084",
+    "effects": [
+      {
+        "passive": false,
+        "type": "Buff",
+        "target": "self",
+        "effect": "power_up",
+        "effect_name": "Strengthen",
+        "duration": 1,
+        "calc_type": "percent",
+        "amount": 70,
+        "chance": 30
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 35,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_8085",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "burn",
+        "effect_name": "Burn",
+        "duration": 2,
+        "calc_type": "number",
+        "amount": 750,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 35,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_8086",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "max_hp_increase",
+        "effect_name": "Increase Max HP",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 777,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "guard_below_hp",
+        "effect_name": "Block Damage",
+        "duration": 0,
+        "calc_type": "",
+        "amount": 80,
+        "chance": 10
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 38,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_8087",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "recover_hp_by_cp_cost",
+        "effect_name": "Heal",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 60,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "increase_reactive",
+        "effect_name": "Reactive Force",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 11,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 43,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_8088",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "insta_reduce_max_cp",
+        "effect_name": "Reduce CP",
+        "duration": 0,
+        "calc_type": "percent",
+        "reduce_type": "MAX",
+        "amount": 30,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 40,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_8089",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "max_hp_increase",
+        "effect_name": "Increase Max HP",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 1600,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 35,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_8090",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "chaos",
+        "effect_name": "Chaos",
+        "duration": 1,
+        "calc_type": "",
+        "amount": 0,
+        "chance": 22
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 35,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_8091",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "blind",
+        "effect_name": "Blind",
+        "duration": 2,
+        "calc_type": "percent",
+        "amount": 25,
+        "chance": 35
+      },
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "blind_attacker",
+        "effect_name": "Blind",
+        "duration": 2,
+        "calc_type": "percent",
+        "amount": 30,
+        "chance": 35
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 35,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "wpn_8092",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "damage_reduce",
+        "effect_name": "Reduce Damage",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 25,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 35,
         "chance": 100
       }
     ]

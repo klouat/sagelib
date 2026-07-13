@@ -212,7 +212,7 @@
         "effect": "accuracy_increase",
         "effect_name": "Increase Accuracy",
         "duration": 0,
-        "calc_type": "percent",
+        "calc_type": "number",
         "amount": 2,
         "chance": 100
       },
@@ -247,7 +247,7 @@
         "passive": true,
         "type": "Buff",
         "target": "self",
-        "effect": "absorpt_damage_cp",
+        "effect": "absorb_damage_to_cp",
         "effect_name": "Recover CP",
         "duration": 0,
         "calc_type": "percent",
@@ -293,7 +293,7 @@
         "effect": "accuracy_increase",
         "effect_name": "Increase Accuracy",
         "duration": 0,
-        "calc_type": "percent",
+        "calc_type": "number",
         "amount": 2,
         "chance": 100
       },
@@ -2831,6 +2831,33 @@
     ]
   },
   {
+    "id": "accessory_2118",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "damage_reduce",
+        "effect_name": "Reduce Damage",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 7,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "hp_recover",
+        "effect_name": "Recover HP",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 3,
+        "chance": 100
+      }
+    ]
+  },
+  {
     "id": "accessory_2119",
     "effects": [
       {
@@ -3013,6 +3040,23 @@
         "duration": 0,
         "calc_type": "number",
         "amount": 15,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "accessory_2128",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "hp_cp_recover",
+        "effect_name": "Recover HP & CP",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 250,
+        "amount_cp": 250,
         "chance": 100
       }
     ]
@@ -3265,6 +3309,55 @@
         "duration": 0,
         "calc_type": "percent",
         "amount": 5,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "accessory_7008",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "damage_increase",
+        "effect_name": "Increase Damage",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 300,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "damage_reduce",
+        "effect_name": "Reduce Damage",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 300,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "agility_increase",
+        "effect_name": "Increase Agility",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 1,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "hp_recover",
+        "effect_name": "Recover HP",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 3,
         "chance": 100
       }
     ]

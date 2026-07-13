@@ -3895,6 +3895,49 @@
     ]
   },
   {
+    "id": "back_82",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "max_hp_increase",
+        "effect_name": "Increase Max HP",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 500,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_523",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "damage_increase",
+        "effect_name": "Increase Damage",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 5,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "max_hp_increase",
+        "effect_name": "Increase Max HP",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 5,
+        "chance": 100
+      }
+    ]
+  },
+  {
     "id": "back_2001",
     "effects": [
       {
@@ -10246,6 +10289,33 @@
     ]
   },
   {
+    "id": "back_2320",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "stun_attacker",
+        "effect_name": "Stun Attacker",
+        "duration": 2,
+        "calc_type": "percent",
+        "amount": 10,
+        "chance": 10
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "cp_recover",
+        "effect_name": "Recover CP",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 250,
+        "chance": 100
+      }
+    ]
+  },
+  {
     "id": "back_2321",
     "effects": [
       {
@@ -11898,6 +11968,611 @@
     ]
   },
   {
+    "id": "back_2397",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "freeze_attacker",
+        "effect_name": "Frozen",
+        "duration": 2,
+        "calc_type": "percent",
+        "amount": 80,
+        "chance": 18
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "cp_recover",
+        "effect_name": "Recover CP",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 300,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_2398",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "max_cp_increase",
+        "effect_name": "Increase Max CP",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 1000,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "cp_recover",
+        "effect_name": "Recover CP",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_2399",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "damage_reduce",
+        "effect_name": "Reduce Damage",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 200,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_2400",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 20,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_2401",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "damage_increase",
+        "effect_name": "Increase Damage",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 300,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_2402",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "damage_increase",
+        "effect_name": "Increase Damage",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 10,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_2403",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "max_hp_increase",
+        "effect_name": "Increase Max HP",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 10,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_2404",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "purify_increase",
+        "effect_name": "Increase Purify",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 5,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_2405",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "hp_cp_recover",
+        "effect_name": "Recover HP CP",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 300,
+        "amount_cp": 300,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_2406",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "bleeding_attacker",
+        "effect_name": "Bleeding Attacker",
+        "duration": 3,
+        "calc_type": "percent",
+        "amount": 25,
+        "chance": 75
+      }
+    ]
+  },
+  {
+    "id": "back_2407",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "convert_damage_taken_hp",
+        "effect_name": "Convert HP",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 20,
+        "chance": 20
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "hp_recover",
+        "effect_name": "Recover HP",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 200,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_2408",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "hp_cp_recover",
+        "effect_name": "Recover HP CP",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 150,
+        "amount_cp": 150,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_2409",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "damage_reduce",
+        "effect_name": "Reduce Damage",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 14,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "agility_increase",
+        "effect_name": "Agility Increase",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 8,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_2410",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "damage_reduce",
+        "effect_name": "Reduce Damage",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "hp_recover",
+        "effect_name": "Recover HP CP",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 200,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_2411",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "dodge_increase",
+        "effect_name": "Increase Dodge Chance",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 10,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "max_hp_increase",
+        "effect_name": "Increase Max HP",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 800,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_2412",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "hp_cp_recover",
+        "effect_name": "Recover HP CP",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 150,
+        "amount_cp": 150,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_2413",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "damage_increase",
+        "effect_name": "Increase Damage",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 12,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_2414",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "ignore_dodge",
+        "effect_name": "Ignore Dodge",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 10,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_2415",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "hp_recover",
+        "effect_name": "Recover HP",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 400,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_2416",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "combustion_increase",
+        "effect_name": "Combustion",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 24,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_2417",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "combustion_increase",
+        "effect_name": "Combustion",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 5,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "purify_increase",
+        "effect_name": "Increase Purify",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 5,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_2418",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "stun_attacker",
+        "effect_name": "Stun Attacker",
+        "duration": 2,
+        "calc_type": "percent",
+        "amount": 8,
+        "chance": 8
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "damage_reduce",
+        "effect_name": "Reduce Damage",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 150,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_2419",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "cp_recover",
+        "effect_name": "Recover CP",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 200,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "critical_increase",
+        "effect_name": "Increase Critical Chance",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 10,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_2420",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "purify_increase",
+        "effect_name": "Increase Purify Chance",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 10,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "agility_increase",
+        "effect_name": "Increase Agility",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 3,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_2421",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "damage_increase",
+        "effect_name": "Increase Damage",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 250,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "dodge_increase",
+        "effect_name": "Increase Dodge",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 5,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_2422",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "hp_recover",
+        "effect_name": "Recover HP",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 200,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "purify_increase",
+        "effect_name": "Increase Purify",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 10,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_2423",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "restrict_attacker",
+        "effect_name": "Restriction",
+        "duration": 1,
+        "calc_type": "",
+        "amount": 0,
+        "chance": 5
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "hp_recover",
+        "effect_name": "Recover HP",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 300,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_4001",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 5,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "agility_increase",
+        "effect_name": "Agility Increase",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 2,
+        "chance": 100
+      }
+    ]
+  },
+  {
     "id": "back_6001",
     "effects": [
       {
@@ -13048,7 +13723,7 @@
         "effect_name": "Increase Max HP",
         "duration": 0,
         "calc_type": "percent",
-        "amount": 8,
+        "amount": 10,
         "chance": 100
       },
       {
@@ -13057,6 +13732,60 @@
         "target": "self",
         "effect": "max_cp_increase",
         "effect_name": "Increase Max CP",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 6,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_6047",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "chaos_attacker",
+        "effect_name": "Chaos",
+        "duration": 2,
+        "calc_type": "",
+        "amount": 0,
+        "chance": 20
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "damage_reduce",
+        "effect_name": "Reduce Damage",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_6048",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "critical_increase",
+        "effect_name": "Increase Critical",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 10,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "mortal",
+        "effect_name": "Mortal",
         "duration": 0,
         "calc_type": "percent",
         "amount": 15,
@@ -13527,6 +14256,60 @@
         "duration": 0,
         "calc_type": "number",
         "amount": 7,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_7016",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "damage_increase",
+        "effect_name": "Increase Damage",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 222,
+        "chance": 100
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "accuracy_increase",
+        "effect_name": "Increase Accuracy",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 10,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_7017",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "immune_internal_injury",
+        "effect_name": "Immune to Internal Injury",
+        "duration": 0,
+        "calc_type": "",
+        "amount": 0,
+        "chance": 25
+      },
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "hp_recover",
+        "effect_name": "Recover HP",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 330,
         "chance": 100
       }
     ]
@@ -14253,6 +15036,102 @@
         "duration": 0,
         "calc_type": "number",
         "amount": 7,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_8031",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "damage_increase",
+        "effect_name": "Increase Damage",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 170,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_8032",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "damage_reduce",
+        "effect_name": "Reduce Damage",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 270,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_8033",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "absorb_hp_attacker",
+        "effect_name": "Absorb HP",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 1,
+        "chance": 30
+      }
+    ]
+  },
+  {
+    "id": "back_8034",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "cp_recover_with_attack",
+        "effect_name": "Recover CP",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 10,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_8035",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "damage_reduce",
+        "effect_name": "Reduce Damage",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 14,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "id": "back_8036",
+    "effects": [
+      {
+        "passive": true,
+        "type": "Buff",
+        "target": "self",
+        "effect": "critical_increase",
+        "effect_name": "Increase Critical",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 10,
         "chance": 100
       }
     ]

@@ -24,17 +24,29 @@ export function Navbar() {
               >
                 Skills
               </Link>
+                <Link
+                href="/library"
+                className="text-muted-foreground transition-colors hover:text-foreground"
+              >
+                Library
+              </Link>
               <Link
                 href="/enemies"
                 className="text-muted-foreground transition-colors hover:text-foreground"
               >
                 Enemies
               </Link>
-              <Link
-                href="/library"
+                <Link
+                href="/pet"
                 className="text-muted-foreground transition-colors hover:text-foreground"
               >
-                Library
+                Pets
+              </Link>
+            <Link
+            href="/chargen"
+            className="text-muted-foreground transition-colors hover:text-foreground"
+                >
+                Chargen
               </Link>
             </nav>
           </div>
@@ -54,16 +66,28 @@ export function Navbar() {
             Skills
           </Link>
           <Link
+            href="/library"
+            className="text-muted-foreground transition-colors hover:text-foreground"
+          >
+            Library
+          </Link>
+          <Link
             href="/enemies"
             className="text-muted-foreground transition-colors hover:text-foreground"
           >
             Enemies
           </Link>
-          <Link
-            href="/library"
+            <Link
+            href="/pet"
             className="text-muted-foreground transition-colors hover:text-foreground"
           >
-            Library
+            Pets
+          </Link>
+            <Link
+            href="/chargen"
+            className="text-muted-foreground transition-colors hover:text-foreground"
+          >
+            Chargen
           </Link>
         </nav>
       </div>

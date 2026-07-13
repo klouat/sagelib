@@ -138,5 +138,16 @@
     "buyable": false,
     "premium": false,
     "loop": true
+  },
+  {
+    "id": "ani_15",
+    "name": "Standby Dual",
+    "category": "standby",
+    "label": "standby_dual",
+    "price": 0,
+    "buyable": false,
+    "premium": false,
+    "loop": true,
+    "na": true
   }
 ]

@@ -920,15 +920,37 @@
         ]
       },
       "crew": {
-        "weapons": [],
-        "hairs": [],
-        "sets": [],
-        "backs": [],
+        "weapons": [
+          "wpn_4037",
+          "wpn_4038",
+          "wpn_4039"
+        ],
+        "hairs": [
+          "hair_8001_%s",
+          "hair_8002_%s",
+          "hair_8003_%s",
+          "hair_8004_%s"
+        ],
+        "sets": [
+          "set_8001_%s",
+          "set_8002_%s",
+          "set_8003_%s",
+          "set_8004_%s"
+        ],
+        "backs": [
+          "back_4001"
+        ],
         "accs": [],
         "items": [],
         "essentials": [
           "material_939",
-          "material_941"
+          "material_941",
+          "material_819",
+          "material_820",
+          "material_821",
+          "material_822",
+          "material_823",
+          "material_773"
         ],
         "skills": []
       }
@@ -948,14 +970,14 @@
         "material_1001",
         "essential_02",
         "essential_01",
-        "wpn_896",
-        "wpn_1338",
-        "wpn_606",
-        "back_380",
-        "back_282",
-        "accessory_30",
-        "pet_rakura",
-        "skill_653"
+        "wpn_602",
+        "wpn_605",
+        "wpn_607",
+        "back_82",
+        "back_523",
+        "accessory_31",
+        "pet_itikura",
+        "skill_656"
       ],
       "grand_prize": [
         "tokens_2000"
@@ -1341,6 +1363,11 @@
           "id": "eoc",
           "lab": "bloodline4",
           "skill": 6
+        },
+        {
+          "id": "kot",
+          "lab": "bloodline4",
+          "skill": 6
         }
       ],
       "secret": [
@@ -1516,6 +1543,13 @@
       },
       "dm": {
         "talent_name": "Dark Matter",
+        "talent_description": "",
+        "is_emblem": false,
+        "price_gold": 10000000,
+        "price_token": 1500
+      },
+      "kot": {
+        "talent_name": "Knowledge of Time",
         "talent_description": "",
         "is_emblem": false,
         "price_gold": 10000000,
@@ -2075,6 +2109,47 @@
         "talent_skill_name": "Dark Phantom Assasinate",
         "talent_skill_description": "Secret: Concentrate the power of dark and turn into a dark phantom to deal damage to enemy.",
         "talent_skill_order": 3
+      },
+      "talent_kot_skill_1": {
+        "talent_skill_id": "skill_1119",
+        "talent_skill_name": "Knowledge of the Age",
+        "talent_skill_description": "",
+        "talent_skill_order": 1
+      },
+      "talent_kot_skill_2": {
+        "talent_skill_id": "skill_1120",
+        "talent_skill_name": "Essence of Time",
+        "talent_skill_description": "",
+        "talent_skill_order": 2
+      },
+      "talent_kot_skill_3": {
+        "talent_skill_id": "skill_1121",
+        "talent_link_skill_id": "skill_1119",
+        "talent_skill_name": "Garden of Wisdom",
+        "talent_skill_description": "",
+        "talent_skill_order": 3
+      },
+      "talent_kot_skill_4": {
+        "talent_skill_id": "skill_1122",
+        "talent_link_skill_id": "skill_1120",
+        "talent_skill_name": "Fast Forward",
+        "talent_skill_description": "",
+        "talent_skill_order": 4
+      },
+      "talent_kot_skill_5": {
+        "talent_skill_id": "skill_1123",
+        "talent_link_skill_id": "skill_1121",
+        "talent_link_skill_id2": "skill_1122",
+        "talent_skill_name": "Heaven Judgement",
+        "talent_skill_description": "",
+        "talent_skill_order": 5
+      },
+      "talent_kot_skill_6": {
+        "talent_skill_id": "skill_1124",
+        "talent_link_skill_id": "skill_1123",
+        "talent_skill_name": "Holy Pillar",
+        "talent_skill_description": "",
+        "talent_skill_order": 6
       }
     }
   },
@@ -2261,6 +2336,10 @@
     "id": "encyclopedia",
     "data": {
       "background": [
+        "mission_1068",
+        "mission_1067",
+        "mission_1066",
+        "mission_1065",
         "mission_1064",
         "mission_1063",
         "mission_1062",
@@ -2493,7 +2572,12 @@
         "pet_minityrant",
         "pet_leak",
         "pet_yinyangdragon",
-        "pet_ancientgolem"
+        "pet_ancientgolem",
+        "pet_christmaspenguin",
+        "pet_crystaldragon",
+        "pet_redhare",
+        "pet_littlejyubi",
+        "pet_liondance"
       ],
       "effect": {
         "buffs": [
@@ -2610,11 +2694,6 @@
           {
             "name": "Overwhelm",
             "description": "Inrease user's Dodge and agility.",
-            "category": "defense"
-          },
-          {
-            "name": "Damage Absorb to HP",
-            "description": "For a number of turns, when the user is attacked, there's a percentage amount of damage that will be converted into HP.",
             "category": "defense"
           },
           {
@@ -3038,6 +3117,21 @@
             "name": "Confinement",
             "description": "The target receives damage caused by their own attacks.",
             "category": "defense"
+          },
+          {
+            "name": "Demonic Curse",
+            "description": "The target loses a percentage amount of HP each turn for a number of turns.",
+            "category": "defense"
+          },
+          {
+            "name": "Cosmic Flames",
+            "description": "Causes the target to lose HP each turn for several turns. If the target already has a negative status, also inflicts Internal Injury for several turns.",
+            "category": "offense"
+          },
+          {
+            "name": "Future Sentence",
+            "description": "While active, all damage dealt to the enemy is stored. When it ends, the stored damage is applied again as an effect. This damage ignores damage reduction, but can be negated by Debuff Resistance. This effect cannot be purified.",
+            "category": "hybrid"
           }
         ]
       }
@@ -3393,7 +3487,8 @@
         "rank_iv": [
           "pet_ultimatekirin",
           "pet_goldwardragon",
-          "pet_jadecosmic"
+          "pet_jadecosmic",
+          "pet_crystaldragon"
         ]
       }
     }
@@ -3403,38 +3498,38 @@
     "data": {
       "clan": [
         {
-          "weapon": "wpn_6076",
-          "back": "back_6045",
+          "weapon": "wpn_6083",
+          "back": "back_6047",
           "accessory": null,
-          "set": "set_6176_%s",
+          "set": "set_6184_%s",
           "hair": "hair_01_%s"
         },
         {
-          "weapon": "wpn_6076",
-          "back": "back_6045",
+          "weapon": "wpn_6083",
+          "back": "back_6047",
           "accessory": null,
-          "set": "set_6177_%s",
+          "set": "set_6185_%s",
           "hair": "hair_01_%s"
         },
         {
-          "weapon": "wpn_6076",
-          "back": "back_6045",
+          "weapon": "wpn_6083",
+          "back": "back_6047",
           "accessory": null,
-          "set": "set_6178_%s",
+          "set": "set_6186_%s",
           "hair": "hair_01_%s"
         },
         {
-          "weapon": "wpn_6076",
-          "back": "back_6045",
+          "weapon": "wpn_6083",
+          "back": "back_6047",
           "accessory": null,
-          "set": "set_6179_%s",
+          "set": "set_6187_%s",
           "hair": "hair_01_%s"
         },
         {
           "weapon": null,
-          "back": "back_6045",
+          "back": "back_6047",
           "accessory": null,
-          "set": "set_6179_%s",
+          "set": "set_6187_%s",
           "hair": "hair_01_%s"
         }
       ],
@@ -3442,62 +3537,62 @@
         "all_squad": [
           {
             "weapon": null,
-            "back": "back_7013",
+            "back": "back_7016",
             "accessory": null,
-            "set": "set_7053_%s",
+            "set": "set_7062_%s",
             "hair": "hair_01_%s"
           },
           {
             "weapon": null,
-            "back": "back_7013",
+            "back": "back_7016",
             "accessory": null,
-            "set": "set_7053_%s",
+            "set": "set_7062_%s",
             "hair": "hair_01_%s"
           },
           {
             "weapon": null,
-            "back": "back_7013",
+            "back": "back_7016",
             "accessory": null,
-            "set": "set_7053_%s",
+            "set": "set_7062_%s",
             "hair": "hair_01_%s"
           },
           {
             "weapon": null,
             "back": null,
             "accessory": null,
-            "set": "set_7053_%s",
+            "set": "set_7062_%s",
             "hair": "hair_01_%s"
           }
         ],
         "winner_squad": [
           {
-            "weapon": "wpn_7013",
+            "weapon": "wpn_7016",
             "back": null,
             "accessory": null,
-            "set": "set_7051_%s",
-            "hair": "hair_7003_%s"
+            "set": "set_7060_%s",
+            "hair": "hair_7006_%s"
           },
           {
             "weapon": null,
             "back": null,
             "accessory": null,
-            "set": "set_7052_%s",
+            "set": "set_7061_%s",
             "hair": "hair_01_%s"
           }
         ],
         "global_rank": [
           {
-            "weapon": "wpn_7013",
+            "weapon": "wpn_7016",
             "back": null,
             "accessory": null,
-            "set": "set_7051_%s",
+            "set": "set_7060_%s",
             "hair": "hair_01_%s"
           },
           {
-            "weapon": "wpn_7013",
+            "weapon": "wpn_7016",
             "back": null,
             "accessory": null,
-            "set": "set_7052_%s",
+            "set": "set_7061_%s",
             "hair": "hair_01_%s"
           }
         ]
@@ -5912,108 +6007,20 @@
   {
     "id": "billing",
     "data": {
-      "packages": {
-        "id.ninjasage.tokens.50000": {
-          "name": "50000 Tokens",
-          "description": "50000 Tokens",
-          "price": 99.99,
-          "rewards": [
-            {
-              "id": "tokens_50000",
-              "quantity": 1
-            }
-          ]
-        },
-        "id.ninjasage.tokens.25000": {
-          "name": "25000 Tokens",
-          "description": "25000 Tokens",
-          "price": 49.99,
-          "rewards": [
-            {
-              "id": "tokens_25000",
-              "quantity": 1
-            }
-          ]
-        },
-        "id.ninjasage.tokens.5000": {
-          "name": "5000 Tokens",
-          "description": "5000 Tokens",
-          "price": 9.99,
-          "rewards": [
-            {
-              "id": "tokens_5000",
-              "quantity": 1
-            }
-          ]
-        },
-        "id.ninjasage.tokens.2500": {
-          "name": "2500 Tokens",
-          "description": "2500 Tokens",
-          "price": 4.99,
-          "rewards": [
-            {
-              "id": "tokens_2500",
-              "quantity": 1
-            }
-          ]
-        },
-        "id.ninjasage.tokens.500": {
-          "name": "500 Tokens",
-          "description": "500 Tokens",
-          "price": 0.99,
-          "rewards": [
-            {
-              "id": "tokens_500",
-              "quantity": 1
-            }
-          ]
-        },
-        "id.ninjasage.emblem": {
-          "name": "Ninja Emblem",
-          "description": "Ninja Emblem",
-          "price": 9.99,
-          "rewards": [
-            {
-              "id": "emblem",
-              "quantity": 1
-            }
-          ]
-        },
-        "id.ninjasage.trial.emblem": {
-          "name": "Trial Ninja Emblem",
-          "description": "30 Days Trial Ninja Emblem",
-          "price": 1.99,
-          "rewards": [
-            {
-              "id": "emblem",
-              "quantity": 1
-            }
-          ]
-        },
-        "id.ninjasage.ancestor": {
-          "name": "Ancestor Package",
-          "description": "Ancestor Package",
-          "price": 9.99,
-          "rewards": [
-            {
-              "id": "hair_309_%s",
-              "quantity": 1
-            },
-            {
-              "id": "set_1155_%s",
-              "quantity": 1
-            },
-            {
-              "id": "back_605",
-              "quantity": 1
-            },
-            {
-              "id": "wpn_1341",
-              "quantity": 1
-            }
-          ]
-        }
-      }
+      "packages": [
+        "id.ninjasage.emblem",
+        "id.ninjasage.ancestor",
+        "id.ninjasage.tokens.500",
+        "id.ninjasage.tokens.1000",
+        "id.ninjasage.tokens.2500",
+        "id.ninjasage.tokens.5000",
+        "id.ninjasage.tokens.25000",
+        "id.ninjasage.tokens.50000",
+        "id.ninjasage.elementalars.1",
+        "id.ninjasage.elementalars.2",
+        "id.ninjasage.elementalars.3",
+        "id.ninjasage.elementalars.4"
+      ]
     }
   },
   {
@@ -7279,6 +7286,285 @@
     }
   },
   {
+    "id": "christmas2025",
+    "data": {
+      "bosses": [
+        {
+          "id": [
+            "ene_2117"
+          ],
+          "name": "Yuki Onna Warrior",
+          "description": "Yuki Onna Warrior is a warrior that is known for its ability to use shuriken to attack its enemies.",
+          "levels": [
+            0,
+            5
+          ],
+          "gold": "level * 2500 / 60",
+          "xp": "level * 2500 / 60",
+          "rewards": [
+            "material_2226",
+            "material_2228",
+            "material_2231"
+          ],
+          "background": "mission_1065"
+        },
+        {
+          "id": [
+            "ene_2118"
+          ],
+          "name": "Snow Spirit",
+          "description": "Snow Spirit is a spirit that is known for its ability to use snow to attack its enemies.",
+          "levels": [
+            0,
+            5
+          ],
+          "gold": "level * 2500 / 60",
+          "xp": "level * 2500 / 60",
+          "rewards": [
+            "material_2226",
+            "material_2227",
+            "material_2231"
+          ],
+          "background": "mission_1065"
+        },
+        {
+          "id": [
+            "ene_2119"
+          ],
+          "name": "Yuki Onna",
+          "description": "Yuki Onna is a spirit that is known for its ability to use snow to attack its enemies.",
+          "levels": [
+            0,
+            5
+          ],
+          "gold": "level * 2500 / 60",
+          "xp": "level * 2500 / 60",
+          "rewards": [
+            "material_2226",
+            "material_2229",
+            "material_2231"
+          ],
+          "background": "mission_1065"
+        }
+      ],
+      "rewards_preview": {
+        "hair": [
+          "hair_2365_%s",
+          "hair_2366_%s"
+        ],
+        "set": [
+          "set_2406_%s",
+          "set_2407_%s"
+        ],
+        "back": [
+          "back_2400",
+          "back_2401",
+          "back_2399"
+        ],
+        "weapon": [
+          "wpn_2403",
+          "wpn_2404"
+        ],
+        "skill": [
+          "skill_2327",
+          "skill_2328",
+          "skill_2329"
+        ]
+      },
+      "milestone_battle": [
+        {
+          "id": "gold_100000",
+          "requirement": 10,
+          "quantity": 1
+        },
+        {
+          "id": "material_2229",
+          "requirement": 50,
+          "quantity": 10
+        },
+        {
+          "id": "hair_2362_%s",
+          "requirement": 100,
+          "quantity": 1
+        },
+        {
+          "id": "essential_05",
+          "requirement": 200,
+          "quantity": 5
+        },
+        {
+          "id": "set_2403_%s",
+          "requirement": 300,
+          "quantity": 1
+        },
+        {
+          "id": "tokens_150",
+          "requirement": 400,
+          "quantity": 1
+        },
+        {
+          "id": "back_2397",
+          "requirement": 600,
+          "quantity": 1
+        },
+        {
+          "id": "wpn_2400",
+          "requirement": 750,
+          "quantity": 1
+        }
+      ],
+      "gacha": {
+        "top": [
+          "skill_2332",
+          "tokens_2000"
+        ],
+        "mid": [
+          "skill_2331",
+          "skill_2330",
+          "skill_521",
+          "skill_552",
+          "skill_756",
+          "wpn_2405",
+          "wpn_2406",
+          "wpn_2407",
+          "wpn_2408",
+          "wpn_1029",
+          "wpn_902",
+          "wpn_2197",
+          "back_2402",
+          "back_2403",
+          "back_2404",
+          "back_2405",
+          "back_2406",
+          "back_386",
+          "back_2188",
+          "back_2189",
+          "material_1001",
+          "essential_03",
+          "essential_04",
+          "essential_05",
+          "tokens_"
+        ],
+        "common": [
+          "hair_2367_%s",
+          "hair_2368_%s",
+          "hair_2369_%s",
+          "hair_2370_%s",
+          "hair_2371_%s",
+          "hair_2372_%s",
+          "hair_2373_%s",
+          "hair_2374_%s",
+          "set_2408_%s",
+          "set_2409_%s",
+          "set_2410_%s",
+          "set_2411_%s",
+          "set_2412_%s",
+          "set_2413_%s",
+          "set_2414_%s",
+          "set_2415_%s",
+          "material_2226",
+          "material_2227",
+          "material_2228",
+          "material_2231",
+          "item_33",
+          "item_34",
+          "item_35",
+          "item_36",
+          "item_40",
+          "item_39",
+          "item_38",
+          "item_37",
+          "item_44",
+          "item_43",
+          "item_42",
+          "item_41",
+          "item_24",
+          "item_32",
+          "item_31",
+          "item_30",
+          "item_29",
+          "item_28",
+          "item_27",
+          "item_26",
+          "item_25",
+          "item_23",
+          "item_22",
+          "item_21",
+          "item_20",
+          "item_19",
+          "item_18",
+          "item_17",
+          "item_16",
+          "item_15",
+          "item_14",
+          "item_13",
+          "item_12",
+          "item_11",
+          "item_10",
+          "item_09",
+          "item_08",
+          "item_07",
+          "item_06",
+          "item_05",
+          "item_04",
+          "item_03",
+          "item_02",
+          "gold_"
+        ],
+        "milestone": [
+          {
+            "id": "material_2231",
+            "requirement": 10,
+            "quantity": 5
+          },
+          {
+            "id": "hair_2363_%s",
+            "requirement": 50,
+            "quantity": 1
+          },
+          {
+            "id": "material_69",
+            "requirement": 100,
+            "quantity": 5
+          },
+          {
+            "id": "set_2404_%s",
+            "requirement": 200,
+            "quantity": 1
+          },
+          {
+            "id": "material_941",
+            "requirement": 300,
+            "quantity": 10
+          },
+          {
+            "id": "tokens_200",
+            "requirement": 400,
+            "quantity": 1
+          },
+          {
+            "id": "back_2398",
+            "requirement": 600,
+            "quantity": 1
+          },
+          {
+            "id": "wpn_2401",
+            "requirement": 750,
+            "quantity": 1
+          }
+        ]
+      },
+      "new_year": [
+        "hair_2364_%s",
+        "set_2405_%s"
+      ],
+      "minigame": [
+        "material_2230",
+        "material_2231"
+      ]
+    }
+  },
+  {
     "id": "divinetree",
     "data": {
       "trees": [
@@ -7363,42 +7649,578 @@
           "quantity": 1
         },
         {
-          "id": "material_2221",
+          "id": "set_2323_%s",
           "requirement": 4,
           "quantity": 10
         },
         {
-          "id": "hair_2355_%s",
+          "id": "pet_minitree",
           "requirement": 7,
           "quantity": 1
         },
         {
-          "id": "essential_05",
+          "id": "accessory_2118",
           "requirement": 10,
-          "quantity": 5
+          "quantity": 1
         },
         {
-          "id": "set_2395_%s",
+          "id": "back_2320",
           "requirement": 14,
           "quantity": 1
         },
         {
-          "id": "tokens_150",
+          "id": "wpn_2327",
           "requirement": 18,
           "quantity": 1
         },
         {
-          "id": "back_2389",
+          "id": "pet_tree",
           "requirement": 23,
           "quantity": 1
         },
         {
-          "id": "wpn_2392",
+          "id": "skill_2254",
           "requirement": 30,
           "quantity": 1
         }
       ],
       "rules": "The Divine Tree is a tree that grows in the village. It is known for its ability to grow fruits and berries\n\n 1. The Divine Tree is a tree that grows in the village. It is known for its ability to grow fruits and berries\n\n 2. The Divine Tree is a tree that grows in the village. It is known for its ability to grow fruits and berries\n\n 3. The Divine Tree is a tree that grows in the village. It is known for its ability to grow fruits and berries"
+    }
+  },
+  {
+    "id": "phantomkyunoki2026",
+    "data": {
+      "bosses": {
+        "id": [
+          "ene_258",
+          "ene_256",
+          "ene_257"
+        ],
+        "name": "Phantom Kyunoki",
+        "description": "Phantom Kyunoki is a ghost that is known for its ability to use phantom energy to attack its enemies.",
+        "levels": [
+          0,
+          5
+        ],
+        "gold": "level * 2500 / 60",
+        "xp": "level * 2500 / 60",
+        "rewards": [
+          "material_2232",
+          "material_2233",
+          "material_2234",
+          "essential_15"
+        ],
+        "background": "mission_1066"
+      },
+      "training": [
+        {
+          "id": "skill_2333",
+          "price": [
+            6499,
+            4999
+          ],
+          "name": "Kinjutsu: Kyunoki's Falling Omen"
+        }
+      ],
+      "rewards_preview": {
+        "hair": [
+          "hair_2375_%s"
+        ],
+        "set": [
+          "set_2416_%s"
+        ],
+        "back": [
+          "back_2407"
+        ],
+        "weapon": [
+          "wpn_2409"
+        ],
+        "skill": []
+      },
+      "milestone_battle": [
+        {
+          "id": "tokens_150",
+          "requirement": 50,
+          "quantity": 1
+        },
+        {
+          "id": "set_716_%s",
+          "requirement": 100,
+          "quantity": 1
+        },
+        {
+          "id": "skill_484",
+          "requirement": 200,
+          "quantity": 1
+        },
+        {
+          "id": "essential_10",
+          "requirement": 300,
+          "quantity": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "valentine2026",
+    "data": {
+      "paket": {
+        "name": "Valentine Package",
+        "price": [
+          1499,
+          999
+        ],
+        "rewards": [
+          "hair_2376_%s",
+          "set_2417_%s",
+          "back_2408",
+          "wpn_2410"
+        ]
+      },
+      "training": [
+        {
+          "id": "skill_2335",
+          "price": [
+            5499,
+            4999
+          ],
+          "name": "Kinjutsu: Cupid Arrow Strike"
+        }
+      ]
+    }
+  },
+  {
+    "id": "anniv2026",
+    "data": {
+      "bosses": {
+        "ene_520": {
+          "id": [
+            "ene_520"
+          ],
+          "name": "Dragon Soldier",
+          "description": "",
+          "levels": [
+            0,
+            5
+          ],
+          "gold": "level * 2500 / 60",
+          "xp": "level * 2500 / 60",
+          "rewards": [
+            "material_2239",
+            "material_2245",
+            "material_2236"
+          ],
+          "background": "mission_1067"
+        },
+        "ene_521": {
+          "id": [
+            "ene_521"
+          ],
+          "name": "Phoenix Sorcerer",
+          "description": "",
+          "levels": [
+            0,
+            5
+          ],
+          "gold": "level * 2500 / 60",
+          "xp": "level * 2500 / 60",
+          "rewards": [
+            "material_2240",
+            "material_2245",
+            "material_2236"
+          ],
+          "background": "mission_1067"
+        },
+        "ene_522": {
+          "id": [
+            "ene_522"
+          ],
+          "name": "Tiger Fighter",
+          "description": "",
+          "levels": [
+            0,
+            5
+          ],
+          "gold": "level * 2500 / 60",
+          "xp": "level * 2500 / 60",
+          "rewards": [
+            "material_2242",
+            "material_2245",
+            "material_2236"
+          ],
+          "background": "mission_1067"
+        },
+        "ene_523": {
+          "id": [
+            "ene_523"
+          ],
+          "name": "Turtle Warrior",
+          "description": "",
+          "levels": [
+            0,
+            5
+          ],
+          "gold": "level * 2500 / 60",
+          "xp": "level * 2500 / 60",
+          "rewards": [
+            "material_2241",
+            "material_2245",
+            "material_2236"
+          ],
+          "background": "mission_1067"
+        },
+        "ene_524": {
+          "id": [
+            "ene_524"
+          ],
+          "name": "Unicorn Knight",
+          "description": "",
+          "levels": [
+            0,
+            5
+          ],
+          "gold": "level * 2500 / 60",
+          "xp": "level * 2500 / 60",
+          "rewards": [
+            "material_2243",
+            "material_2245",
+            "material_2236"
+          ],
+          "background": "mission_1067"
+        },
+        "ene_525": {
+          "id": [
+            "ene_525"
+          ],
+          "name": "Rock Guardian",
+          "description": "",
+          "levels": [
+            0,
+            5
+          ],
+          "gold": "level * 12500 / 10",
+          "xp": "level * 12500 / 10",
+          "rewards": [
+            "material_2244",
+            "material_2245",
+            "material_2236"
+          ],
+          "background": "mission_1068"
+        }
+      },
+      "milestone_battle": [
+        {
+          "id": "gold_100000",
+          "requirement": 10,
+          "quantity": 1
+        },
+        {
+          "id": "material_2245",
+          "requirement": 50,
+          "quantity": 10
+        },
+        {
+          "id": "hair_2380_%s",
+          "requirement": 100,
+          "quantity": 1
+        },
+        {
+          "id": "essential_05",
+          "requirement": 200,
+          "quantity": 5
+        },
+        {
+          "id": "set_2421_%s",
+          "requirement": 300,
+          "quantity": 1
+        },
+        {
+          "id": "tokens_150",
+          "requirement": 400,
+          "quantity": 1
+        },
+        {
+          "id": "back_2415",
+          "requirement": 600,
+          "quantity": 1
+        },
+        {
+          "id": "wpn_2417",
+          "requirement": 750,
+          "quantity": 1
+        }
+      ],
+      "gacha": {
+        "top": [
+          "skill_2339",
+          "tokens_2000"
+        ],
+        "mid": [
+          "skill_2340",
+          "skill_2341",
+          "skill_2245",
+          "skill_2246",
+          "skill_2247",
+          "wpn_2420",
+          "wpn_2421",
+          "wpn_2422",
+          "wpn_2423",
+          "wpn_2313",
+          "wpn_2314",
+          "wpn_2315",
+          "back_2417",
+          "back_2418",
+          "back_2419",
+          "back_2420",
+          "back_2421",
+          "back_2306",
+          "back_2308",
+          "back_2309",
+          "essential_14",
+          "material_1001",
+          "essential_03",
+          "essential_04",
+          "essential_05",
+          "tokens_"
+        ],
+        "common": [
+          "hair_2382_%s",
+          "hair_2383_%s",
+          "hair_2384_%s",
+          "hair_2385_%s",
+          "hair_2386_%s",
+          "hair_2387_%s",
+          "hair_2388_%s",
+          "hair_2389_%s",
+          "set_2423_%s",
+          "set_2424_%s",
+          "set_2425_%s",
+          "set_2426_%s",
+          "set_2427_%s",
+          "set_2428_%s",
+          "set_2429_%s",
+          "set_2430_%s",
+          "material_2236",
+          "material_2166",
+          "material_2167",
+          "material_2168",
+          "material_2169",
+          "material_2170",
+          "material_2171",
+          "material_2172",
+          "item_33",
+          "item_34",
+          "item_35",
+          "item_36",
+          "item_40",
+          "item_39",
+          "item_38",
+          "item_37",
+          "item_44",
+          "item_43",
+          "item_42",
+          "item_41",
+          "item_24",
+          "item_32",
+          "item_31",
+          "item_30",
+          "item_29",
+          "item_28",
+          "item_27",
+          "item_26",
+          "item_25",
+          "item_23",
+          "item_22",
+          "item_21",
+          "item_20",
+          "item_19",
+          "item_18",
+          "item_17",
+          "item_16",
+          "item_15",
+          "item_14",
+          "item_13",
+          "item_12",
+          "item_11",
+          "item_10",
+          "item_09",
+          "item_08",
+          "item_07",
+          "item_06",
+          "item_05",
+          "item_04",
+          "item_03",
+          "item_02",
+          "gold_"
+        ],
+        "milestone": [
+          {
+            "id": "material_2236",
+            "requirement": 10,
+            "quantity": 5
+          },
+          {
+            "id": "hair_2381_%s",
+            "requirement": 50,
+            "quantity": 1
+          },
+          {
+            "id": "material_69",
+            "requirement": 100,
+            "quantity": 5
+          },
+          {
+            "id": "set_2422_%s",
+            "requirement": 200,
+            "quantity": 1
+          },
+          {
+            "id": "material_941",
+            "requirement": 300,
+            "quantity": 10
+          },
+          {
+            "id": "tokens_200",
+            "requirement": 400,
+            "quantity": 1
+          },
+          {
+            "id": "back_2416",
+            "requirement": 600,
+            "quantity": 1
+          },
+          {
+            "id": "wpn_2418",
+            "requirement": 750,
+            "quantity": 1
+          }
+        ]
+      },
+      "rewards_preview": {
+        "hair": [
+          "hair_2378_%s",
+          "hair_2379_%s"
+        ],
+        "set": [
+          "set_2419_%s",
+          "set_2420_%s"
+        ],
+        "back": [
+          "back_2412",
+          "back_2413",
+          "back_2414"
+        ],
+        "weapon": [
+          "wpn_2414",
+          "wpn_2415",
+          "wpn_2416"
+        ],
+        "skill": [
+          "skill_2336",
+          "skill_2337"
+        ]
+      },
+      "spending": [
+        {
+          "id": "essential_01",
+          "quantity": 3,
+          "requirement": 10
+        },
+        {
+          "id": "tp_200",
+          "quantity": 1,
+          "requirement": 25
+        },
+        {
+          "id": "material_1001",
+          "quantity": 1,
+          "requirement": 50
+        },
+        {
+          "id": "material_69",
+          "quantity": 25,
+          "requirement": 100
+        },
+        {
+          "id": "tp_250",
+          "quantity": 1,
+          "requirement": 250
+        },
+        {
+          "id": "ss_500",
+          "quantity": 1,
+          "requirement": 500
+        },
+        {
+          "id": "hair_2377_%s",
+          "quantity": 1,
+          "requirement": 1000
+        },
+        {
+          "id": "set_2418_%s",
+          "quantity": 1,
+          "requirement": 2500
+        },
+        {
+          "id": "accessory_2128",
+          "quantity": 1,
+          "requirement": 5000
+        },
+        {
+          "id": "back_2409",
+          "quantity": 1,
+          "requirement": 10000
+        },
+        {
+          "id": "pet_redhare",
+          "quantity": 1,
+          "requirement": 20000
+        },
+        {
+          "id": "wpn_2411",
+          "quantity": 1,
+          "requirement": 30000
+        },
+        {
+          "id": "skill_2338",
+          "quantity": 1,
+          "requirement": 50000
+        }
+      ],
+      "minigame": [
+        "material_2237",
+        "material_2238",
+        "material_2236"
+      ],
+      "wishing_tree": [
+        "wpn_2412",
+        "back_2410",
+        "wpn_2413",
+        "back_2411",
+        "gold_",
+        "tokens_",
+        "tp_",
+        "ss_"
+      ]
+    }
+  },
+  {
+    "id": "ramadhan2026",
+    "data": {
+      "paket": {
+        "name": "Ramadhan Package",
+        "price": [
+          6999,
+          5999
+        ],
+        "rewards": [
+          "hair_2390_%s",
+          "set_2431_%s",
+          "back_2422",
+          "wpn_2425",
+          "skill_2344"
+        ]
+      }
     }
   }
 ]

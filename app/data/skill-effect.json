@@ -20,13 +20,11 @@
       {
         "type": "Buff",
         "target": "self",
-        "effect": "aqua_regia",
-        "effect_name": "Poseidon's Blessing",
-        "duration": 1,
+        "effect": "increase_buff_duration",
+        "effect_name": "Increase Buff Duration",
+        "duration": 0,
         "calc_type": "",
-        "increase_purify": 5,
-        "increase_accuracy": 10000,
-        "amount": 0,
+        "amount": 100,
         "chance": 100
       }
     ]
@@ -35,8 +33,8 @@
     "skill_id": "skill_03",
     "skill_effect": [
       {
-        "type": "Debuff",
         "target": "enemy",
+        "type": "Debuff",
         "effect": "stun",
         "effect_name": "Stun",
         "duration": 2,
@@ -6168,6 +6166,21 @@
         "multi_hit": true,
         "amount": 10,
         "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_484",
+    "skill_effect": [
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "reduce_hp_as_damage",
+        "reduce_type": "CURRENT",
+        "effect_name": "Reduce HP",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 15
       }
     ]
   },
@@ -12450,7 +12463,7 @@
         "effect_name": "Reduce HP",
         "duration": 0,
         "calc_type": "percent",
-        "amount": 12,
+        "amount": 10,
         "chance": 100
       }
     ]
@@ -12846,6 +12859,481 @@
         "multi_hit": true,
         "frostbite_amount": 12,
         "bleeding_amount": 100,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_2326",
+    "skill_effect": [
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "disperse",
+        "effect_name": "Disperse",
+        "duration": 1,
+        "calc_type": "",
+        "amount": 0,
+        "chance": 100
+      },
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "chaos",
+        "effect_name": "Chaos",
+        "duration": 3,
+        "calc_type": "",
+        "amount": 0,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_2327",
+    "skill_effect": [
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "frozen",
+        "effect_name": "Frozen",
+        "duration": 2,
+        "calc_type": "percent",
+        "multi_hit": true,
+        "amount": 80,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_2328",
+    "skill_effect": [
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "weaken",
+        "effect_name": "Weaken",
+        "duration": 3,
+        "calc_type": "percent",
+        "multi_hit": true,
+        "amount": 35,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_2329",
+    "skill_effect": [
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "disperse",
+        "effect_name": "Disperse",
+        "duration": 1,
+        "calc_type": "",
+        "amount": 0,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_2330",
+    "skill_effect": [
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "frozen",
+        "effect_name": "Frozen",
+        "duration": 3,
+        "calc_type": "percent",
+        "amount": 80,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_2331",
+    "skill_effect": [
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "slow",
+        "effect_name": "Slow",
+        "duration": 4,
+        "calc_type": "percent",
+        "amount": 30,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_2332",
+    "skill_effect": [
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "burn",
+        "effect_name": "Burn",
+        "duration": 5,
+        "calc_type": "percent",
+        "amount": 4,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_2333",
+    "skill_effect": [
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "cp_drain",
+        "reduce_type": "CURRENT",
+        "effect_name": "Reduce CP",
+        "duration": 0,
+        "calc_type": "percent",
+        "multi_hit": true,
+        "amount": 25,
+        "chance": 100
+      },
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "weaken",
+        "effect_name": "Weaken",
+        "duration": 3,
+        "calc_type": "percent",
+        "multi_hit": true,
+        "amount": 70,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_2334",
+    "skill_effect": [
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "disorient",
+        "effect_name": "Disorient",
+        "duration": 3,
+        "calc_type": "percent",
+        "amount": 25,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_2335",
+    "skill_effect": [
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "disperse",
+        "effect_name": "Disperse",
+        "duration": 1,
+        "calc_type": "",
+        "amount": 0,
+        "chance": 100
+      },
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "blind",
+        "effect_name": "Blind",
+        "duration": 1,
+        "calc_type": "percent",
+        "amount": 25,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_2336",
+    "skill_effect": [
+      {
+        "target": "self",
+        "type": "Buff",
+        "effect": "reflexes",
+        "effect_name": "Flexible",
+        "duration": 3,
+        "calc_type": "percent",
+        "amount": 35,
+        "chance": 100
+      },
+      {
+        "target": "self",
+        "type": "Buff",
+        "effect": "protection",
+        "effect_name": "Protection",
+        "duration": 3,
+        "calc_type": "percent",
+        "amount": 65,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_2337",
+    "skill_effect": [
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "bleeding",
+        "effect_name": "Bleeding",
+        "duration": 2,
+        "calc_type": "percent",
+        "amount": 45,
+        "chance": 100
+      },
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "burning",
+        "effect_name": "Burning",
+        "duration": 2,
+        "calc_type": "percent",
+        "amount": 6,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_2338",
+    "skill_effect": [
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "muddy",
+        "effect_name": "Muddy",
+        "duration": 4,
+        "calc_type": "percent",
+        "multi_hit": true,
+        "amount": 40,
+        "chance": 100
+      },
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "bleeding",
+        "effect_name": "Bleeding",
+        "duration": 4,
+        "calc_type": "percent",
+        "multi_hit": true,
+        "amount": 40,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_2339",
+    "skill_effect": [
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "disperse",
+        "effect_name": "Disperse",
+        "duration": 1,
+        "calc_type": "",
+        "amount": 0,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_2340",
+    "skill_effect": [
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "prison",
+        "effect_name": "Prison",
+        "duration": 2,
+        "calc_type": "percent",
+        "amount": 3,
+        "amount_cp": 3,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_2342",
+    "skill_effect": [
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "chaos",
+        "effect_name": "Chaos",
+        "duration": 3,
+        "multi_hit": true,
+        "calc_type": "",
+        "amount": 0,
+        "chance": 100
+      },
+      {
+        "target": "self",
+        "type": "Buff",
+        "effect": "increase_agility",
+        "effect_name": "Agility Increase",
+        "duration": 4,
+        "calc_type": "number",
+        "amount": 150,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_2343",
+    "skill_effect": [
+      {
+        "target": "self",
+        "type": "Buff",
+        "effect": "purify",
+        "effect_name": "Purify",
+        "duration": 1,
+        "calc_type": "number",
+        "amount": 0,
+        "chance": 100
+      },
+      {
+        "target": "self",
+        "type": "Buff",
+        "effect": "concentration",
+        "effect_name": "Concentration",
+        "duration": 2,
+        "calc_type": "percent",
+        "amount": 50,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_2344",
+    "skill_effect": [
+      {
+        "target": "self",
+        "type": "Buff",
+        "effect": "rapid_cooldown",
+        "effect_name": "Rapid Cooldown",
+        "duration": 0,
+        "calc_type": "number",
+        "amount": 3,
+        "chance": 100
+      },
+      {
+        "target": "self",
+        "type": "Buff",
+        "effect": "protection",
+        "effect_name": "Protection",
+        "duration": 4,
+        "calc_type": "percent",
+        "amount": 50,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_2345",
+    "skill_effect": [
+      {
+        "target": "self",
+        "type": "Buff",
+        "effect": "purify",
+        "effect_name": "Purify",
+        "duration": 1,
+        "calc_type": "number",
+        "amount": 0,
+        "chance": 100
+      },
+      {
+        "target": "self",
+        "type": "Buff",
+        "effect": "heal",
+        "effect_name": "Heal",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 100,
+        "chance": 100
+      },
+      {
+        "target": "self",
+        "type": "Buff",
+        "effect": "power_up",
+        "effect_name": "Strengthen",
+        "duration": 1,
+        "calc_type": "number",
+        "amount": 1000,
+        "chance": 100
+      },
+      {
+        "target": "self",
+        "type": "Buff",
+        "effect": "insta_consume_all_cp",
+        "effect_name": "Consume All CP",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 100,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_2346",
+    "skill_effect": [
+      {
+        "target": "self",
+        "type": "Buff",
+        "effect": "purify",
+        "effect_name": "Purify",
+        "duration": 1,
+        "calc_type": "number",
+        "amount": 0,
+        "chance": 100
+      },
+      {
+        "target": "self",
+        "type": "Buff",
+        "effect": "debuff_resist",
+        "effect_name": "Debuff Resist",
+        "duration": 4,
+        "calc_type": "percent",
+        "amount": 0,
+        "chance": 100
+      },
+      {
+        "target": "self",
+        "type": "Buff",
+        "effect": "protection",
+        "effect_name": "Protection",
+        "duration": 4,
+        "calc_type": "percent",
+        "amount": 100,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_2347",
+    "skill_effect": [
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "cp_drain",
+        "reduce_type": "MAX",
+        "effect_name": "Reduce CP",
+        "duration": 0,
+        "calc_type": "percent",
+        "amount": 85,
+        "chance": 100
+      },
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "meridian_injury",
+        "effect_name": "Meridian Injury",
+        "duration": 2,
+        "calc_type": "",
+        "amount": 0,
         "chance": 100
       }
     ]
@@ -14807,7 +15295,7 @@
         "target": "enemy",
         "type": "Debuff",
         "effect": "cp_drain",
-        "reduce_type": "MAX",
+        "reduce_type": "CURRENT",
         "effect_name": "Reduce CP",
         "duration": 0,
         "calc_type": "percent",
@@ -14833,11 +15321,11 @@
         "target": "enemy",
         "type": "Debuff",
         "effect": "cp_drain",
-        "reduce_type": "MAX",
+        "reduce_type": "CURRENT",
         "effect_name": "Reduce CP",
         "duration": 0,
         "calc_type": "percent",
-        "amount": 80,
+        "amount": 65,
         "chance": 100
       },
       {
@@ -14845,9 +15333,91 @@
         "type": "Debuff",
         "effect": "chaos",
         "effect_name": "Chaos",
-        "duration": 3,
+        "duration": 2,
         "calc_type": "",
         "amount": 0,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_6093",
+    "skill_effect": [
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "blind",
+        "effect_name": "Blind",
+        "duration": 3,
+        "calc_type": "percent",
+        "multi_hit": true,
+        "amount": 50,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_6094",
+    "skill_effect": [
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "blind",
+        "effect_name": "Blind",
+        "duration": 3,
+        "calc_type": "percent",
+        "multi_hit": true,
+        "amount": 100,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_6095",
+    "skill_effect": [
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "restriction",
+        "effect_name": "Restriction",
+        "duration": 2,
+        "calc_type": "",
+        "amount": 0,
+        "chance": 100
+      },
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "weaken",
+        "effect_name": "Weaken",
+        "duration": 2,
+        "calc_type": "percent",
+        "amount": 100,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_6096",
+    "skill_effect": [
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "restriction",
+        "effect_name": "Restriction",
+        "duration": 4,
+        "calc_type": "",
+        "amount": 0,
+        "chance": 100
+      },
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "weaken",
+        "effect_name": "Weaken",
+        "duration": 4,
+        "calc_type": "percent",
+        "amount": 100,
         "chance": 100
       }
     ]
@@ -15987,6 +16557,117 @@
     ]
   },
   {
+    "skill_id": "skill_7042",
+    "skill_effect": [
+      {
+        "type": "Buff",
+        "target": "self",
+        "effect": "emberstep_demonic",
+        "effect_name": "Emberstep Demonic",
+        "duration": 3,
+        "calc_type": "percent",
+        "amount": 30,
+        "chance": 100
+      },
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "disperse",
+        "effect_name": "Disperse",
+        "duration": 1,
+        "calc_type": "",
+        "amount": 0,
+        "chance": 8
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_7043",
+    "skill_effect": [
+      {
+        "type": "Buff",
+        "target": "self",
+        "effect": "emberstep_demonic",
+        "effect_name": "Emberstep Demonic",
+        "duration": 5,
+        "calc_type": "percent",
+        "amount": 50,
+        "chance": 100
+      },
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "disperse",
+        "effect_name": "Disperse",
+        "duration": 1,
+        "calc_type": "",
+        "amount": 0,
+        "chance": 12
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_7044",
+    "skill_effect": [
+      {
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "cosmic_flame",
+        "effect_name": "Cosmic Flame",
+        "duration": 3,
+        "calc_type": "percent",
+        "amount": 8,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_7045",
+    "skill_effect": [
+      {
+        "type": "Debuff",
+        "target": "enemy",
+        "effect": "cosmic_flame",
+        "effect_name": "Cosmic Flame",
+        "duration": 3,
+        "calc_type": "percent",
+        "multi_hit": true,
+        "amount": 12,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_7046",
+    "skill_effect": [
+      {
+        "target": "self",
+        "type": "Buff",
+        "effect": "purify",
+        "effect_name": "Purify",
+        "duration": 1,
+        "calc_type": "number",
+        "amount": 0,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_7047",
+    "skill_effect": [
+      {
+        "target": "self",
+        "type": "Buff",
+        "effect": "purify",
+        "effect_name": "Purify",
+        "duration": 1,
+        "calc_type": "number",
+        "amount": 0,
+        "chance": 100
+      }
+    ]
+  },
+  {
     "skill_id": "skill_8001",
     "skill_effect": [
       {
@@ -16402,7 +17083,6 @@
         "effect_name": "Disperse",
         "duration": 1,
         "calc_type": "",
-        "multi_hit": true,
         "amount": 0,
         "chance": 100
       },
@@ -16413,7 +17093,6 @@
         "effect_name": "Disorient",
         "duration": 4,
         "calc_type": "percent",
-        "multi_hit": true,
         "amount": 30,
         "chance": 100
       }
@@ -16427,6 +17106,61 @@
         "type": "Debuff",
         "effect": "restriction",
         "effect_name": "Restriction",
+        "duration": 4,
+        "calc_type": "",
+        "amount": 0,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_8021",
+    "skill_effect": [
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "weaken",
+        "effect_name": "Weaken",
+        "duration": 4,
+        "calc_type": "percent",
+        "amount": 80,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_8022",
+    "skill_effect": [
+      {
+        "target": "self",
+        "type": "Buff",
+        "effect": "power_up",
+        "effect_name": "Strengthen",
+        "duration": 1,
+        "calc_type": "percent",
+        "amount": 60,
+        "chance": 100
+      },
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "blind",
+        "effect_name": "Blind",
+        "duration": 3,
+        "calc_type": "percent",
+        "amount": 40,
+        "chance": 100
+      }
+    ]
+  },
+  {
+    "skill_id": "skill_8023",
+    "skill_effect": [
+      {
+        "target": "enemy",
+        "type": "Debuff",
+        "effect": "stun",
+        "effect_name": "Stun",
         "duration": 4,
         "calc_type": "",
         "amount": 0,

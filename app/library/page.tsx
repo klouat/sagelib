@@ -16,6 +16,16 @@ import {
   DialogHeader,
   DialogTitle,
 } from "@/components/ui/dialog";
+// Added Lucide icons to match Skills page
+import {
+  Sword,
+  Shield,
+  TrendingUp,
+  Coins,
+  Star,
+  Package,
+  Search,
+} from "lucide-react";
 
 interface LibraryItem {
   id: string;
@@ -25,7 +35,7 @@ interface LibraryItem {
   level: number;
   damage: number;
   sell_price: number;
-  type: string;               // "back" | "wpn" | "accessory" | "set" | etc.
+  type: string;                 // "back" | "wpn" | "accessory" | "set" | etc.
   premium: boolean;
   price_pvp: number;
   buyable_clan: boolean;
@@ -201,7 +211,7 @@ export default function LibraryPage() {
     );
   }
 
-  // Filter (keep simple)
+  // Filter
   const filteredItems = items.filter((item) => {
     const matchesType = typeFilter === 'all' || item.type === typeFilter;
     const q = searchQuery.toLowerCase();
@@ -213,7 +223,7 @@ export default function LibraryPage() {
     return matchesType && matchesSearch;
   });
 
-  const sortedItems = filteredItems; // no extra sorting
+  const sortedItems = filteredItems; 
   const totalPages = Math.ceil(sortedItems.length / itemsPerPage);
   const currentItems = sortedItems.slice(
     (currentPage - 1) * itemsPerPage,
@@ -278,11 +288,16 @@ export default function LibraryPage() {
 
   return (
     <div className="container mx-auto px-4 py-8">
-      <h1 className="text-3xl font-bold mb-6 text-foreground">Library</h1>
+      <h1 className="text-3xl font-bold mb-6 text-foreground flex items-center gap-2">
+         {/* Using Package or Sword as a generic header icon */}
+         <Package className="w-8 h-8 text-primary" />
+         Library
+      </h1>
 
       {/* Toolbar */}
       <div className="flex flex-col gap-4 mb-6 sm:flex-row sm:items-center">
-        <div className="flex-1 max-w-md">
+        <div className="flex-1 max-w-md relative">
+           <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 text-muted-foreground w-4 h-4" />
           <input
             type="text"
             placeholder="Search items..."
@@ -291,7 +306,7 @@ export default function LibraryPage() {
               setSearchQuery(e.target.value);
               setCurrentPage(1);
             }}
-            className="w-full px-4 py-2 border rounded-md bg-background text-foreground border-input focus:outline-none focus:ring-2 focus:ring-ring"
+            className="w-full pl-10 pr-4 py-2 border rounded-md bg-background text-foreground border-input focus:outline-none focus:ring-2 focus:ring-ring"
           />
         </div>
 
@@ -325,47 +340,121 @@ export default function LibraryPage() {
       {/* Grid */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
         {currentItems.map((item) => (
-          <Card
+          <div
             key={item.id}
-            className="hover:shadow-lg transition-shadow cursor-pointer border-border"
-            onClick={async () => {
-              setSelectedItem(item);
-              setIsModalOpen(true);
-
-              // If the clicked item has effects (back/wpN/accessory), load them
-              if (item.type === 'back' || item.type === 'wpn' || item.type === 'accessory') {
-                await loadEffects(item.type as EffectType, item.id);
-              }
-            }}
+            className="transition-transform hover:scale-[1.03] duration-200"
           >
-            <CardHeader>
-              <CardTitle className="flex justify-between items-center">
-                <span className="text-foreground">{item.name}</span>
-                <span className="text-sm bg-primary/10 text-primary px-2 py-1 rounded">
-                  Level {item.level}
-                </span>
-              </CardTitle>
-            </CardHeader>
-            <CardContent>
-              <div className="space-y-2">
-                <p className="text-muted-foreground line-clamp-3">
-                  {item.description}
-                </p>
-                <div className="grid grid-cols-2 gap-2 text-sm">
-                  <div>
-                    <span className="font-semibold text-foreground">Type:</span>{" "}
-                    <span className="text-muted-foreground">
-                      {getTypeDisplayName(item.type)}
-                    </span>
+            <Card
+              className="cursor-pointer border-border hover:border-primary/50 transition-colors h-full"
+              onClick={async () => {
+                setSelectedItem(item);
+                setIsModalOpen(true);
+                // If the clicked item has effects, load them
+                if (item.type === 'back' || item.type === 'wpn' || item.type === 'accessory') {
+                  await loadEffects(item.type as EffectType, item.id);
+                }
+              }}
+            >
+              <CardHeader className="pb-2">
+                {/* Changed items-start to items-center for better alignment with the big icon */}
+                <CardTitle className="flex justify-between items-center gap-2">
+                  
+                  {/* Left Side: Icon + Name */}
+                  <div className="flex items-center gap-2 min-w-0">
+                    {item.type === 'wpn' ? (
+                        <Sword className="w-5 h-5 text-primary flex-shrink-0" />
+                    ) : (
+                        <Package className="w-5 h-5 text-primary flex-shrink-0" />
+                    )}
+                    <span className="line-clamp-1">{item.name}</span>
                   </div>
-                  <div>
-                    <span className="font-semibold text-foreground">Damage:</span>{" "}
-                    <span className="text-muted-foreground">{item.damage}</span>
+                  
+                  {/* Right Side: Level + Image Box */}
+                  <div className="flex items-center gap-2 flex-shrink-0">
+                    <span className="text-sm bg-primary/10 text-primary px-2 py-1 rounded flex items-center gap-1 whitespace-nowrap">
+                      <TrendingUp className="w-3 h-3" />
+                      Lvl {item.level}
+                    </span>
+
+                    {/* === ICON PREVIEW (Only for Weapons) === */}
+                    {item.type === 'wpn' && (
+                        <div className="border border-border rounded-md overflow-hidden bg-muted w-14 h-14 flex-shrink-0 flex items-center justify-center p-1">
+                        <img 
+                            src={`https://cdn.jsdelivr.net/gh/klouat/sage@main/weapons/${item.id}_icon.webp`} 
+                            alt={item.name}
+                            className="w-full h-full object-contain"
+                            loading="lazy"
+                            onError={(e) => {
+                            (e.target as HTMLImageElement).style.display = 'none'; 
+                            }}
+                        />
+                        </div>
+                    )}
+                  </div>
+                </CardTitle>
+              </CardHeader>
+              <CardContent>
+                <div className="space-y-2">
+                  <p className="text-muted-foreground text-sm line-clamp-2 min-h-[40px]">
+                    {item.description}
+                  </p>
+                  
+                  <div className="grid grid-cols-2 gap-2 text-sm">
+                    {/* Type */}
+                    <div className="flex items-center gap-1">
+                        <Shield className="w-3 h-3 text-muted-foreground" />
+                        <span className="font-semibold text-foreground">Type:</span>
+                        <span className="text-muted-foreground">{getTypeDisplayName(item.type)}</span>
+                    </div>
+
+                    {/* Damage (Conditional) */}
+                    {item.damage > 0 && (
+                        <div className="flex items-center gap-1">
+                            <Sword className="w-3 h-3 text-muted-foreground" />
+                            <span className="font-semibold text-foreground">Dmg:</span>
+                            <span className="text-muted-foreground">{item.damage}</span>
+                        </div>
+                    )}
+
+                    {/* Sell Price */}
+                    <div className="flex items-center gap-1">
+                        <Coins className="w-3 h-3 text-muted-foreground" />
+                        <span className="font-semibold text-foreground">Sell:</span>
+                        <span className="text-muted-foreground">{item.sell_price}</span>
+                    </div>
+
+                    {/* Prestige Price (Conditional) */}
+                      {item.price_prestige > 0 && (
+                        <div className="flex items-center gap-1">
+                            <Star className="w-3 h-3 text-muted-foreground" />
+                            <span className="font-semibold text-foreground">Prest:</span>
+                            <span className="text-muted-foreground">{item.price_prestige}</span>
+                        </div>
+                    )}
+                  </div>
+
+                  {/* Footer Row */}
+                  <div className="mt-4 flex justify-between items-center">
+                    <div className="flex items-center gap-1 text-sm">
+                      <Coins className="w-3 h-3 text-muted-foreground" />
+                      <span className="font-semibold">Price:</span>
+                      {item.price_gold > 0 
+                        ? `${item.price_gold} G` 
+                        : item.price_tokens > 0 
+                            ? `${item.price_tokens} T` 
+                            : item.price_pvp > 0
+                                ? `${item.price_pvp} P`
+                                : "Free"}
+                    </div>
+                    <div className={`px-2 py-1 rounded flex items-center gap-1 text-xs ${item.premium ? 'bg-yellow-100 text-yellow-800' : 'bg-green-100 text-green-800'}`}>
+                      {item.premium ? <Star className="w-3 h-3" /> : null}
+                      {item.premium ? 'Premium' : 'Standard'}
+                    </div>
                   </div>
                 </div>
-              </div>
-            </CardContent>
-          </Card>
+              </CardContent>
+            </Card>
+          </div>
         ))}
       </div>
 
@@ -452,84 +541,93 @@ export default function LibraryPage() {
       </div>
 
       {/* Modal */}
-    <Dialog open={isModalOpen} onOpenChange={setIsModalOpen}>
-  {/* wider dialog + remove default padding so we control it */}
-  <DialogContent className="max-w-3xl p-0">
-    {selectedItem && (
-      <>
-        {/* sticky header so the title stays visible */}
-        <DialogHeader className="sticky top-0 z-10 border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 px-6 py-4">
-          <DialogTitle className="flex justify-between items-center">
-            <span>{selectedItem.name}</span>
-            <Button
-              variant="ghost"
-              size="sm"
-              onClick={() => setIsModalOpen(false)}
-              className="h-8 w-8 p-0"
-            >
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                className="h-4 w-4"
-              >
-                <line x1="18" y1="6" x2="6" y2="18"></line>
-                <line x1="6" y1="6" x2="18" y2="18"></line>
-              </svg>
-              <span className="sr-only">Close</span>
-            </Button>
-          </DialogTitle>
-        </DialogHeader>
+      <Dialog open={isModalOpen} onOpenChange={setIsModalOpen}>
+        <DialogContent className="max-w-3xl p-0">
+          {selectedItem && (
+            <>
+              <DialogHeader className="sticky top-0 z-10 border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 px-6 py-4">
+                <DialogTitle className="flex justify-between items-center">
+                  <span>{selectedItem.name}</span>
+                  <Button
+                    variant="ghost"
+                    size="sm"
+                    onClick={() => setIsModalOpen(false)}
+                    className="h-8 w-8 p-0"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      className="h-4 w-4"
+                    >
+                      <line x1="18" y1="6" x2="6" y2="18"></line>
+                      <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                    <span className="sr-only">Close</span>
+                  </Button>
+                </DialogTitle>
+              </DialogHeader>
 
-        {/* scrollable body */}
-        <div className="max-h-[80vh] overflow-y-auto px-6 py-5 space-y-6">
-          {/* Item Details */}
-          <section>
-            <h3 className="font-semibold mb-2">Item Details</h3>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-              <div><span className="font-medium">Type:</span> {getTypeDisplayName(selectedItem.type)}</div>
-              <div><span className="font-medium">Damage:</span> {selectedItem.damage}</div>
-              <div><span className="font-medium">Level:</span> {selectedItem.level}</div>
-              <div><span className="font-medium">Price Prestige:</span> {selectedItem.price_prestige}</div>
-              <div><span className="font-medium">Sell Price:</span> {selectedItem.sell_price}</div>
-            </div>
-          </section>
+              <div className="max-h-[80vh] overflow-y-auto px-6 py-5 space-y-6">
+                
+                {/* === MODAL WEAPON PREVIEW === */}
+                {selectedItem.type === 'wpn' && (
+                  <div className="flex justify-center w-full bg-muted/20 border border-border rounded-lg p-4">
+                    <img 
+                      src={`https://cdn.jsdelivr.net/gh/klouat/sage@main/weapons/${selectedItem.id}_weapon.webp`}
+                      alt={selectedItem.name}
+                      className="max-h-[250px] w-auto object-contain drop-shadow-md"
+                    />
+                  </div>
+                )}
 
-          {/* Description */}
-          <section>
-            <h3 className="font-semibold mb-2">Description</h3>
-            <p className="text-muted-foreground">{selectedItem.description}</p>
-          </section>
+                {/* Item Details */}
+                <section>
+                  <h3 className="font-semibold mb-2">Item Details</h3>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                    <div><span className="font-medium">Type:</span> {getTypeDisplayName(selectedItem.type)}</div>
+                    <div><span className="font-medium">Damage:</span> {selectedItem.damage}</div>
+                    <div><span className="font-medium">Level:</span> {selectedItem.level}</div>
+                    <div><span className="font-medium">Price Prestige:</span> {selectedItem.price_prestige}</div>
+                    <div><span className="font-medium">Sell Price:</span> {selectedItem.sell_price}</div>
+                  </div>
+                </section>
 
-          {/* Purchase Information */}
-          <section>
-            <h3 className="font-semibold mb-2">Purchase Information</h3>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-              <div><span className="font-medium">Buyable:</span> {selectedItem.buyable ? "Yes" : "No"}</div>
-              <div><span className="font-medium">Sellable:</span> {selectedItem.sellable ? "Yes" : "No"}</div>
-              <div><span className="font-medium">Premium:</span> {selectedItem.premium ? "Yes" : "No"}</div>
-              <div><span className="font-medium">Clan Buyable:</span> {selectedItem.buyable_clan ? "Yes" : "No"}</div>
-              <div><span className="font-medium">Price (Gold):</span> {selectedItem.price_gold}</div>
-              <div><span className="font-medium">Price (Tokens):</span> {selectedItem.price_tokens}</div>
-              <div><span className="font-medium">Price (PVP):</span> {selectedItem.price_pvp}</div>
-            </div>
-          </section>
+                {/* Description */}
+                <section>
+                  <h3 className="font-semibold mb-2">Description</h3>
+                  <p className="text-muted-foreground">{selectedItem.description}</p>
+                </section>
 
-          {/* Effects sections (your existing components/blocks) */}
-          <EffectsSection type="back" />
-          <EffectsSection type="wpn" />
-          <EffectsSection type="accessory" />
-        </div>
-      </>
-    )}
-  </DialogContent>
-</Dialog>
+                {/* Purchase Information */}
+                <section>
+                  <h3 className="font-semibold mb-2">Purchase Information</h3>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                    <div><span className="font-medium">Buyable:</span> {selectedItem.buyable ? "Yes" : "No"}</div>
+                    <div><span className="font-medium">Sellable:</span> {selectedItem.sellable ? "Yes" : "No"}</div>
+                    <div><span className="font-medium">Premium:</span> {selectedItem.premium ? "Yes" : "No"}</div>
+                    <div><span className="font-medium">Clan Buyable:</span> {selectedItem.buyable_clan ? "Yes" : "No"}</div>
+                    <div><span className="font-medium">Price (Gold):</span> {selectedItem.price_gold}</div>
+                    <div><span className="font-medium">Price (Tokens):</span> {selectedItem.price_tokens}</div>
+                    <div><span className="font-medium">Price (PVP):</span> {selectedItem.price_pvp}</div>
+                  </div>
+                </section>
+
+                {/* Effects sections */}
+                <EffectsSection type="back" />
+                <EffectsSection type="wpn" />
+                <EffectsSection type="accessory" />
+              </div>
+            </>
+          )}
+        </DialogContent>
+      </Dialog>
     </div>
   );
 }

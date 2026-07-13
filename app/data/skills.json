@@ -8739,11 +8739,10 @@
     "cp_cost": 400,
     "cooldown": 15,
     "target": "Single",
-    "description": "(Kinjutsu) Not Available.",
+    "description": "(Kinjutsu) Lock target for 2 turns when target HP is below 50%. Reduce attack damage by 100% when target HP is 50% or above.",
     "name": "Kinjutsu: The Flute of God Killing",
     "type": "7",
     "premium": false,
-    "na": true,
     "anims": {
       "hit": [
         95
@@ -8791,11 +8790,10 @@
     "cp_cost": 400,
     "cooldown": 15,
     "target": "Single",
-    "description": "(Kinjutsu) Not Available.",
+    "description": "(Kinjutsu) Target inflicts 'Internal Injury' and 'bleeding' for 3 turns. (Disable healing effect and 30% bleeding)",
     "name": "Kinjutsu: The Mark of God Killing",
     "type": "7",
     "premium": false,
-    "na": true,
     "anims": {
       "hit": [
         80
@@ -8809,6 +8807,28 @@
       ]
     },
     "attack_hit_position": "startpos"
+  },
+  {
+    "id": "skill_656",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 1,
+    "damage": 400,
+    "hit_chance": 0,
+    "cp_cost": 10,
+    "cooldown": 15,
+    "target": "Single",
+    "description": "(Kinjutsu) Increase all damage by 40% for all attacks next turn. Inflicts Blind (30%) on the target for 2 turns.",
+    "name": "Kinjutsu: The Arrow of God Killing",
+    "type": "6",
+    "premium": false,
+    "anims": {
+      "hit": [
+        61
+      ]
+    },
+    "attack_hit_position": "range_3"
   },
   {
     "id": "skill_526",
@@ -12075,6 +12095,32 @@
     "attack_hit_position": "range_3"
   },
   {
+    "id": "skill_484",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 40,
+    "damage": 400,
+    "hit_chance": 0,
+    "cp_cost": 800,
+    "cooldown": 15,
+    "target": "Single",
+    "description": "(Kinjutsu) Seal the target with Kyunoki power, directly remove target's 15% remained HP. The higher remained HP, higher the damage.",
+    "name": "Kinjutsu: Phantom Kyunoki Seals",
+    "type": "7",
+    "premium": false,
+    "anims": {
+      "hit": [
+        164
+      ],
+      "fullscreen": {
+        "add": 65,
+        "remove": 177
+      }
+    },
+    "attack_hit_position": "range_3"
+  },
+  {
     "id": "skill_1018",
     "price_tokens": 0,
     "buyable": false,
@@ -12085,7 +12131,7 @@
     "cp_cost": 0,
     "cooldown": 0,
     "target": "Self",
-    "description": "After the enemy used a skill in battle, there is 25% chance you can automatically copy and use that skill immediately. Not effective when CP is not adequate for copying skill. (PvP Jutsu)(Talent skills will not be copied).",
+    "description": "After the enemy used a skill in battle, there is 15% chance you can automatically copy and use that skill immediately. Not effective when CP is not adequate for copying skill. (PvP Jutsu)(Talent skills will not be copied).",
     "name": "Eye of Mirror",
     "type": "9",
     "premium": false
@@ -12101,7 +12147,7 @@
     "cp_cost": 0,
     "cooldown": 0,
     "target": "Self",
-    "description": "30% chance to rebound Genjutsu (Talent skill will not be affected).",
+    "description": "20% chance to rebound Genjutsu (Talent skill will not be affected).",
     "name": "Crescent Eye of Mirror",
     "type": "9",
     "premium": false
@@ -12808,7 +12854,7 @@
     "cp_cost": 0,
     "cooldown": 0,
     "target": "Self",
-    "description": "70% chance to reduce target's damage by 20% (3 turns)",
+    "description": "70% chance to reduce target's damage by 32% (3 turns)",
     "name": "Demon Song",
     "type": "9",
     "premium": false
@@ -12843,8 +12889,8 @@
     "level": 10,
     "damage": 10,
     "hit_chance": 0,
-    "cp_cost": 9.1,
-    "cooldown": 16,
+    "cp_cost": 7.29,
+    "cooldown": 14,
     "target": "Single",
     "description": "Put target's 1 random skill into cooldown for 14 turns (PvP Jutsu)",
     "name": "Demon Song: Song of Fantasia",
@@ -12868,7 +12914,7 @@
     "cp_cost": 0,
     "cooldown": 0,
     "target": "Self",
-    "description": "48% chance to recover 6% HP & CP when using water and Earth skills",
+    "description": "58% chance to recover 6% HP & CP when using water and Earth skills",
     "name": "Nature Power",
     "type": "9",
     "premium": false
@@ -12881,8 +12927,8 @@
     "level": 10,
     "damage": 7.3,
     "hit_chance": 0,
-    "cp_cost": 10,
-    "cooldown": 16,
+    "cp_cost": 8.25,
+    "cooldown": 15,
     "target": "Single",
     "description": "Stun target (2 turns)",
     "name": "Secret Enraged Forest: Smothering Bind",
@@ -13026,7 +13072,7 @@
     "cp_cost": 11,
     "cooldown": 16,
     "target": "Single",
-    "description": "65% Chance to inflict 2% 'Burn' for 2 turns",
+    "description": "70% Chance to inflict 3% 'Burn' for 2 turns",
     "name": "Secret Lava: Lava Spirits",
     "type": "9",
     "premium": false,
@@ -13048,7 +13094,7 @@
     "cp_cost": 0,
     "cooldown": 0,
     "target": "Single",
-    "description": "11% chance to freeze target (1 turn). Enemies under 'Freeze' status receives 80% damage reduction but cannot act during that turn.",
+    "description": "13% chance to freeze target (1 turn). Enemies under 'Freeze' status receives 80% damage reduction but cannot act during that turn.",
     "name": "Absolute Zero Zone",
     "type": "9",
     "premium": false
@@ -13064,7 +13110,7 @@
     "cp_cost": 9.1,
     "cooldown": 20,
     "target": "Single",
-    "description": "Reduce damage taken by 25% (2 turns) Reduce Target's 12% CP during target's attack",
+    "description": "Reduce damage taken by 30% (2 turns) Reduce Target's 12% CP during target's attack",
     "name": "Secret Icy Crystal: Hakukage Horo",
     "type": "9",
     "premium": false,
@@ -13342,7 +13388,7 @@
     "cp_cost": 0,
     "cooldown": 0,
     "target": "Single",
-    "description": "35% chance to use skill without CP (Talent is not effected). For the first time the skill is used, has 25% chance to cut the cooldown in half (Talent and Senjutsu is not effected).",
+    "description": "45% chance to use skill without CP (Talent is not effected). For the first time the skill is used, has 25% chance to cut the cooldown in half (Talent and Senjutsu is not effected).",
     "name": "Future Vision",
     "type": "9",
     "premium": false,
@@ -13420,7 +13466,7 @@
     "cp_cost": 0,
     "cooldown": 0,
     "target": "Single",
-    "description": "Increase purify chance and max cp by 10%.",
+    "description": "Increase purify chance and max cp by 15%.",
     "name": "Tailed Beast Absorption",
     "type": "9",
     "premium": false,
@@ -13519,7 +13565,7 @@
     "cp_cost": 0,
     "cooldown": 0,
     "target": "Self",
-    "description": "10% chance to resist all debuff.",
+    "description": "7% chance to resist all debuff.",
     "name": "Crystal Mastery",
     "type": "9",
     "premium": false
@@ -13688,6 +13734,153 @@
       ]
     },
     "attack_hit_position": "meele_2"
+  },
+  {
+    "id": "skill_1119",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 10,
+    "damage": 10,
+    "hit_chance": 0,
+    "cp_cost": 0,
+    "cooldown": 0,
+    "target": "Self",
+    "description": "For every 500 max HP, increase agility by 2.",
+    "name": "Knowledge of the Age",
+    "type": "9",
+    "premium": false
+  },
+  {
+    "id": "skill_1120",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 10,
+    "damage": 10,
+    "hit_chance": 0,
+    "cp_cost": 0,
+    "cooldown": 0,
+    "target": "Self",
+    "description": "For every 12 Agility points, increase all attack damage by 1%.",
+    "name": "Essence of Time",
+    "type": "9",
+    "premium": false
+  },
+  {
+    "id": "skill_1121",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 10,
+    "damage": 0,
+    "hit_chance": 0,
+    "cp_cost": 8.2,
+    "cooldown": 16,
+    "target": "Self",
+    "description": "Increase all active buff duration by 3 turns.",
+    "name": "Garden of Wisdom",
+    "type": "9",
+    "premium": false,
+    "anims": {
+      "hit": [
+        73
+      ]
+    },
+    "attack_hit_position": "range_3"
+  },
+  {
+    "id": "skill_1122",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 10,
+    "damage": 0,
+    "hit_chance": 0,
+    "cp_cost": 14.5,
+    "cooldown": 16,
+    "target": "Single",
+    "description": "Stores all damage dealt to the enemy for 4 turns. After the duration ends, the total stored damage is applied as an effect. This damage ignores all damage reduction effects, but can be negated by Debuff Resistance. This effect cannot be purified.",
+    "name": "Future Sentence",
+    "type": "9",
+    "premium": false,
+    "anims": {
+      "hit": [
+        142
+      ],
+      "fullscreen": {
+        "add": 12,
+        "remove": 148
+      }
+    },
+    "attack_hit_position": "range_3"
+  },
+  {
+    "id": "skill_1123",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 10,
+    "damage": 5.5,
+    "hit_chance": 0,
+    "cp_cost": 9.1,
+    "cooldown": 16,
+    "target": "All",
+    "multi_hit": true,
+    "description": "Inflicts Chaos on all enemies, preventing them from moving for 3 turns.",
+    "name": "Heaven Judgement",
+    "type": "9",
+    "premium": false,
+    "anims": {
+      "hit": [
+        102
+      ],
+      "fullscreen": {
+        "add": 12,
+        "remove": 126
+      },
+      "effects": [
+        {
+          "name": "effectMc",
+          "add": 30,
+          "type": "target"
+        }
+      ]
+    },
+    "attack_hit_position": "range_3"
+  },
+  {
+    "id": "skill_1124",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 10,
+    "damage": 17.78,
+    "hit_chance": 0,
+    "cp_cost": 10,
+    "cooldown": 19,
+    "target": "Single",
+    "description": "Reduces the enemy's CP by 55% and inflicts Internal Injury for 3 turns.",
+    "name": "Holy Pillar",
+    "type": "9",
+    "premium": false,
+    "anims": {
+      "hit": [
+        74
+      ],
+      "fullscreen": {
+        "add": 12,
+        "remove": 119
+      },
+      "effects": [
+        {
+          "name": "effectMc",
+          "add": 18,
+          "type": "target"
+        }
+      ]
+    },
+    "attack_hit_position": "range_3"
   },
   {
     "id": "skill_2001",
@@ -15064,7 +15257,7 @@
         85
       ]
     },
-    "attack_hit_position": "startpos"
+    "attack_hit_position": "range_2"
   },
   {
     "id": "skill_2061",
@@ -20952,7 +21145,7 @@
     "buyable": false,
     "price_gold": 0,
     "level": 40,
-    "damage": 100,
+    "damage": 0,
     "hit_chance": 0,
     "cp_cost": 10,
     "cooldown": 16,
@@ -21058,13 +21251,6 @@
     "anims": {
       "hit": [
         138
-      ],
-      "effects": [
-        {
-          "name": "effectMc",
-          "add": 7,
-          "type": "target"
-        }
       ]
     },
     "attack_hit_position": "range_3"
@@ -21084,7 +21270,6 @@
     "name": "Kinjutsu: Silver Bullet Combo",
     "type": "6",
     "premium": false,
-    "na": true,
     "anims": {
       "hit": [
         137
@@ -21107,7 +21292,6 @@
     "name": "Kinjutsu: Fox Fire",
     "type": "7",
     "premium": false,
-    "na": true,
     "anims": {
       "hit": [
         155
@@ -21322,13 +21506,13 @@
     "price_tokens": 0,
     "buyable": false,
     "price_gold": 0,
-    "level": 1,
-    "damage": 0,
+    "level": 20,
+    "damage": 1111,
     "hit_chance": 0,
     "cp_cost": 10,
-    "cooldown": 14,
+    "cooldown": 11,
     "target": "Single",
-    "description": "(Kinjutsu) ",
+    "description": "(Kinjutsu) Remove all positive status from target and 'Chaos' enemy for 3 turns.",
     "name": "Kinjutsu: Sanguine Frost Arrow Strike (Limited)",
     "type": "6",
     "category": "leaderboard",
@@ -21345,18 +21529,18 @@
     "price_tokens": 0,
     "buyable": false,
     "price_gold": 0,
-    "level": 1,
+    "level": 20,
     "damage": 0,
     "hit_chance": 0,
     "cp_cost": 400,
     "cooldown": 14,
-    "target": "Single",
-    "description": "(Kinjutsu) ",
+    "target": "All",
+    "multi_hit": true,
+    "description": "(Kinjutsu) Freeze all target for 2 turns. (Frozen target damage taken reduced by 80%)",
     "name": "Kinjutsu: Snowflakes Illusion",
     "type": "7",
     "category": "event",
     "premium": false,
-    "na": true,
     "anims": {
       "hit": [
         110
@@ -21369,21 +21553,21 @@
     "price_tokens": 0,
     "buyable": false,
     "price_gold": 0,
-    "level": 1,
+    "level": 40,
     "damage": 0,
     "hit_chance": 0,
-    "cp_cost": 400,
-    "cooldown": 14,
-    "target": "Single",
-    "description": "(Kinjutsu) ",
+    "cp_cost": 250,
+    "cooldown": 16,
+    "target": "All",
+    "multi_hit": true,
+    "description": "(Kinjutsu) Weaken all enemy attack damage by 35% for 3 turns.",
     "name": "Kinjutsu: Ice Cataclysm",
     "type": "7",
     "category": "event",
     "premium": false,
-    "na": true,
     "anims": {
       "hit": [
-        137
+        72
       ]
     },
     "attack_hit_position": "range_3"
@@ -21393,24 +21577,481 @@
     "price_tokens": 0,
     "buyable": false,
     "price_gold": 0,
-    "level": 1,
+    "level": 20,
     "damage": 0,
     "hit_chance": 0,
-    "cp_cost": 10,
-    "cooldown": 14,
+    "cp_cost": 300,
+    "cooldown": 16,
     "target": "Single",
-    "description": "(Kinjutsu) ",
+    "description": "(Kinjutsu) Remove all positive status from target.",
     "name": "Kinjutsu: Glacier Punch",
-    "type": "6",
+    "type": "7",
     "category": "event",
     "premium": false,
-    "na": true,
     "anims": {
       "hit": [
         40
       ]
     },
     "attack_hit_position": "meele_3"
+  },
+  {
+    "id": "skill_2330",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 20,
+    "damage": 0,
+    "hit_chance": 0,
+    "cp_cost": 399,
+    "cooldown": 16,
+    "target": "Single",
+    "description": "(Kinjutsu) Freeze the target for 3 turns. (Frozen reduces damage made by 80%).",
+    "name": "Kinjutsu: Frost Crystal",
+    "type": "7",
+    "category": "event",
+    "premium": false,
+    "anims": {
+      "hit": [
+        78
+      ]
+    },
+    "attack_hit_position": "meele_4"
+  },
+  {
+    "id": "skill_2331",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 20,
+    "damage": 0,
+    "hit_chance": 0,
+    "cp_cost": 299,
+    "cooldown": 14,
+    "target": "Single",
+    "description": "(Kinjutsu) Reduce enemy agility by 30% for 2 turns.",
+    "name": "Kinjutsu: Snow Break",
+    "type": "7",
+    "category": "event",
+    "premium": false,
+    "anims": {
+      "hit": [
+        38
+      ]
+    },
+    "attack_hit_position": "meele_3"
+  },
+  {
+    "id": "skill_2332",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 20,
+    "damage": 0,
+    "hit_chance": 0,
+    "cp_cost": 330,
+    "cooldown": 16,
+    "target": "Single",
+    "description": "(Kinjutsu) Burn enemy max HP by 4% for 5 turns.",
+    "name": "Kinjutsu: Surprise Package",
+    "type": "7",
+    "category": "event",
+    "premium": false,
+    "anims": {
+      "hit": [
+        100
+      ]
+    },
+    "attack_hit_position": "meele_3"
+  },
+  {
+    "id": "skill_2333",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 60,
+    "damage": 0,
+    "hit_chance": 0,
+    "cp_cost": 650,
+    "cooldown": 16,
+    "target": "All",
+    "multi_hit": true,
+    "description": "Drain 25% CP of all targets chakra and reduces attack damage by 50% for 3 turns.",
+    "name": "Kinjutsu: Kyunoki's Falling Omen",
+    "type": "7",
+    "category": "event",
+    "premium": false,
+    "anims": {
+      "hit": [
+        69
+      ]
+    },
+    "attack_hit_position": "range_3"
+  },
+  {
+    "id": "skill_2334",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 1,
+    "damage": 0,
+    "hit_chance": 0,
+    "cp_cost": 400,
+    "cooldown": 10,
+    "target": "Single",
+    "description": "(Kinjutsu) Decrease targets rate to critical, dodge, combustion, purify and reactive force by 25% for 3 turns.",
+    "name": "Kinjutsu: Element Remake 2026",
+    "type": "7",
+    "premium": false,
+    "category": "event",
+    "anims": {
+      "hit": [
+        117
+      ],
+      "effects": [
+        {
+          "name": "effectMc",
+          "add": 30,
+          "type": "target"
+        }
+      ],
+      "fullscreen": {
+        "add": 47,
+        "remove": 99
+      }
+    },
+    "attack_hit_position": "range_3"
+  },
+  {
+    "id": "skill_2335",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 40,
+    "damage": 234,
+    "hit_chance": 0,
+    "cp_cost": 10,
+    "cooldown": 15,
+    "target": "Single",
+    "description": "(Kinjutsu) Removes all positive status to the target and negative status to user. Inflict 'Blind' 25% to target for 1 turns.",
+    "name": "Kinjutsu: Cupid Arrow Strike",
+    "type": "6",
+    "category": "event",
+    "premium": false,
+    "na": true,
+    "anims": {
+      "hit": [
+        97
+      ],
+      "fullscreen": {
+        "add": 48,
+        "remove": 100
+      },
+      "effects": [
+        {
+          "name": "effectMc",
+          "add": 84,
+          "type": "target"
+        }
+      ]
+    },
+    "attack_hit_position": "range_3"
+  },
+  {
+    "id": "skill_2336",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 60,
+    "damage": 0,
+    "hit_chance": 0,
+    "cp_cost": 10,
+    "cooldown": 15,
+    "target": "Self",
+    "description": "Increase dodge chance by 35% for 3 turn. Reduces incoming damage by 65% for 3 turns.",
+    "name": "Kinjutsu: Shield of Lion",
+    "type": "6",
+    "category": "event",
+    "premium": false,
+    "anims": {
+      "hit": [
+        66
+      ]
+    },
+    "attack_hit_position": "range_3"
+  },
+  {
+    "id": "skill_2337",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 60,
+    "damage": 350,
+    "hit_chance": 0,
+    "cp_cost": 10,
+    "cooldown": 14,
+    "target": "Single",
+    "description": "Inflict 'Bleeding' by 45% for 2 turn and Inflict 'Burning' 6% for 2 turns.",
+    "name": "Kinjutsu: Shield Shatterer",
+    "type": "6",
+    "category": "event",
+    "premium": false,
+    "anims": {
+      "hit": [
+        46
+      ]
+    },
+    "attack_hit_position": "meele_2"
+  },
+  {
+    "id": "skill_2338",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 80,
+    "damage": 300,
+    "hit_chance": 0,
+    "cp_cost": 10,
+    "cooldown": 16,
+    "target": "All",
+    "multi_hit": true,
+    "description": "(Kinjutsu) Reduce 40% purify chance to all enemies for 4 turns and inflict 'Bleeding' by 40% for 4 turns.",
+    "name": "Kinjutsu: Earth Shaker",
+    "type": "6",
+    "category": "spending",
+    "premium": false,
+    "anims": {
+      "hit": [
+        58
+      ]
+    },
+    "attack_hit_position": "meele_3"
+  },
+  {
+    "id": "skill_2339",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 40,
+    "damage": 210,
+    "hit_chance": 0,
+    "cp_cost": 500,
+    "cooldown": 15,
+    "target": "Single",
+    "description": "(Kinjutsu) Clear enemy positive status.",
+    "name": "Kinjutsu: Element Breaker",
+    "type": "7",
+    "category": "event",
+    "premium": false,
+    "anims": {
+      "hit": [
+        101
+      ]
+    },
+    "attack_hit_position": "meele_3"
+  },
+  {
+    "id": "skill_2340",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 40,
+    "damage": 240,
+    "hit_chance": 0,
+    "cp_cost": 315,
+    "cooldown": 14,
+    "target": "Single",
+    "description": "(Kinjutsu) Reduce target HP & CP by 3% and stun target for 2 turns.",
+    "name": "Kinjutsu: Art of Water Torrent",
+    "type": "7",
+    "category": "event",
+    "premium": false,
+    "anims": {
+      "hit": [
+        107
+      ],
+      "effects": [
+        {
+          "name": "effectMc",
+          "add": 59,
+          "type": "target"
+        }
+      ]
+    },
+    "attack_hit_position": "range_3"
+  },
+  {
+    "id": "skill_2341",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 60,
+    "damage": 710,
+    "hit_chance": 1000,
+    "cp_cost": 10,
+    "cooldown": 10,
+    "target": "Single",
+    "description": "Strike your enemy with the power of the blaze. This Skills Have High Damage and is extremely accurate.",
+    "name": "Kinjutsu: Spear of Blaze Warrior",
+    "type": "6",
+    "category": "event",
+    "premium": false,
+    "anims": {
+      "hit": [
+        96
+      ],
+      "effects": [
+        {
+          "name": "effectMc",
+          "add": 53,
+          "type": "target"
+        }
+      ]
+    },
+    "attack_hit_position": "range_3"
+  },
+  {
+    "id": "skill_2342",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 20,
+    "damage": 777,
+    "hit_chance": 0,
+    "cp_cost": 320,
+    "cooldown": 13,
+    "target": "All",
+    "multi_hit": true,
+    "description": "Unleashes a relentless Dragon Slashing Combo, striking all enemies with overwhelming force. Increase agility by 150 for 4 turn. Chaos all enemy for 3 turns.",
+    "name": "Kinjutsu: Dragon Slashing Combo (Limited)",
+    "type": "7",
+    "category": "leaderboard",
+    "premium": false,
+    "anims": {
+      "hit": [
+        50
+      ]
+    },
+    "attack_hit_position": "range_3"
+  },
+  {
+    "id": "skill_2343",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 40,
+    "damage": 0,
+    "hit_chance": 0,
+    "cp_cost": 440,
+    "cooldown": 14,
+    "target": "Self",
+    "description": "(Kinjutsu) Clear all negative status. Increases critical chance by 50% for 2 turns.",
+    "name": "Kinjutsu: Lucky Horse Blessing",
+    "type": "7",
+    "category": "event",
+    "premium": false,
+    "anims": {
+      "hit": [
+        95
+      ]
+    },
+    "attack_hit_position": "range_3"
+  },
+  {
+    "id": "skill_2344",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 1,
+    "damage": 0,
+    "hit_chance": 0,
+    "cp_cost": 600,
+    "cooldown": 30,
+    "target": "Self",
+    "description": "(Kinjutsu) Reduce damage taken by 50% for 4 turns. Reduce 4 cooldown turns of skills that are resting.",
+    "name": "Kinjutsu: Ramadhan Devotion",
+    "type": "7",
+    "category": "event",
+    "premium": false,
+    "anims": {
+      "hit": [
+        33
+      ]
+    },
+    "attack_hit_position": "range_3"
+  },
+  {
+    "id": "skill_2345",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 20,
+    "damage": 0,
+    "hit_chance": 0,
+    "cp_cost": 10,
+    "cooldown": 9999,
+    "target": "Self",
+    "description": "(Kinjutsu) User consumes all CP to remove all negative status and fully heal user (100% recover HP). Increase all attack damage by 1000 for the next turn after using this skill.",
+    "name": "Kinjutsu: Spirit Purifying Aura",
+    "type": "7",
+    "category": "package",
+    "premium": false,
+    "anims": {
+      "hit": [
+        91
+      ],
+      "fullscreen": {
+        "add": 37,
+        "remove": 67
+      }
+    },
+    "attack_hit_position": "range_3"
+  },
+  {
+    "id": "skill_2346",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 40,
+    "damage": 0,
+    "hit_chance": 0,
+    "cp_cost": 250,
+    "cooldown": 14,
+    "target": "Self",
+    "description": "(Kinjutsu) Clear user all negative status, ignore all incoming damage and resist any negative status for 4 turn.",
+    "name": "Kinjutsu: Dustveil Fortification",
+    "type": "7",
+    "category": "package",
+    "premium": false,
+    "anims": {
+      "hit": [
+        61
+      ]
+    },
+    "attack_hit_position": "range_3"
+  },
+  {
+    "id": "skill_2347",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 40,
+    "damage": 700,
+    "hit_chance": 0,
+    "cp_cost": 500,
+    "cooldown": 18,
+    "target": "Single",
+    "description": "Drain 85% of the target CP. Target cannot recover CP for 2 turns. This effect cannot be purified.",
+    "name": "Kinjutsu: Earthshatter Twin Cleave",
+    "type": "7",
+    "category": "package",
+    "premium": false,
+    "anims": {
+      "hit": [
+        59
+      ]
+    },
+    "attack_hit_position": "meele_1"
   },
   {
     "id": "skill_3500",
@@ -21647,11 +22288,12 @@
     "cp_cost": 790,
     "cooldown": 20,
     "target": "Single",
-    "description": "Cause 30% damage of the loss HP to target.",
+    "description": "Cause 15% damage of the user HP to target.",
     "name": "Senjutsu: Power of Toad",
     "type": "11",
     "multi_hit": true,
     "premium": false,
+    "na": true,
     "anims": {
       "hit": [
         22
@@ -21675,6 +22317,7 @@
     "type": "11",
     "multi_hit": true,
     "premium": false,
+    "na": true,
     "anims": {
       "hit": [
         76
@@ -21831,7 +22474,7 @@
     "cp_cost": 0,
     "cooldown": 0,
     "target": "Self",
-    "description": "When current SP reaches to 90% or above, player have 18% chance ignore all damage. (If player get ‘Sage Mode’ effect, it judges to full of SP).",
+    "description": "When current SP reaches to 90% or above, player have 10% chance ignore all damage.",
     "name": "Senjutsu: Shedding",
     "type": "11",
     "multi_hit": true,
@@ -21882,6 +22525,7 @@
     "type": "11",
     "multi_hit": true,
     "premium": false,
+    "na": true,
     "anims": {
       "hit": [
         22
@@ -21905,6 +22549,7 @@
     "type": "11",
     "multi_hit": true,
     "premium": false,
+    "na": true,
     "anims": {
       "hit": [
         22
@@ -24331,23 +24976,22 @@
     "buyable": false,
     "price_gold": 0,
     "level": 40,
-    "damage": 680,
+    "damage": 580,
     "hit_chance": 0,
     "cp_cost": 10,
-    "cooldown": 12,
+    "cooldown": 14,
     "target": "Single",
     "description": "(Kinjutsu) An ancient powerful technique that mutilates the target rendering them completely enfeeble. Drains the target's current CP by 50% and applies chaos status for 1 turn. (Using Taijutsu reduce your HP by 5%)",
     "name": "S45 Kinjutsu: Junkai Tsubame Gaeshi",
-    "type": "7",
+    "type": "6",
     "category": "clan",
     "premium": false,
-    "na": true,
     "anims": {
       "hit": [
         39
       ]
     },
-    "attack_hit_position": "range_3"
+    "attack_hit_position": "meele_4"
   },
   {
     "id": "skill_6092",
@@ -24355,20 +24999,129 @@
     "buyable": false,
     "price_gold": 0,
     "level": 40,
-    "damage": 780,
+    "damage": 680,
     "hit_chance": 0,
     "cp_cost": 10,
-    "cooldown": 10,
+    "cooldown": 12,
     "target": "Single",
-    "description": "(Kinjutsu) An ancient powerful technique that mutilates the target rendering them completely enfeeble. Drains the target's current CP by 80% and applies chaos status for 3 turns. (Using Taijutsu reduce your HP by 5%)",
+    "description": "(Kinjutsu) An ancient powerful technique that mutilates the target rendering them completely enfeeble. Drains the target's current CP by 65% and applies chaos status for 2 turns. (Using Taijutsu reduce your HP by 5%)",
     "name": "S45 Kinjutsu: Advance Junkai Tsubame Gaeshi",
+    "type": "6",
+    "category": "clan",
+    "premium": false,
+    "anims": {
+      "hit": [
+        39
+      ]
+    },
+    "attack_hit_position": "meele_4"
+  },
+  {
+    "id": "skill_6093",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 80,
+    "damage": 0,
+    "hit_chance": 0,
+    "cp_cost": 170,
+    "cooldown": 15,
+    "target": "All",
+    "multi_hit": true,
+    "description": "(Kinjutsu) Attack through crystal refraction. Opponent team is inflicted negative effect 'Blind' for 3 turns (Blind: extra 50% dodge rate during opponent's attack).",
+    "name": "S46 Kinjutsu: Prism Refraction",
+    "type": "7",
+    "category": "clan",
+    "premium": false,
+    "anims": {
+      "hit": [
+        60
+      ]
+    },
+    "attack_hit_position": "range_2"
+  },
+  {
+    "id": "skill_6094",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 80,
+    "damage": 0,
+    "hit_chance": 0,
+    "cp_cost": 130,
+    "cooldown": 13,
+    "target": "All",
+    "multi_hit": true,
+    "description": "(Kinjutsu)  Attack through crystal refraction. Opponent team is inflicted negative effect 'Blind' for 3 turns (Blind: extra 100% dodge rate during opponent's attack).",
+    "name": "S46 Kinjutsu: Advance Prism Refraction",
+    "type": "7",
+    "category": "clan",
+    "premium": false,
+    "anims": {
+      "hit": [
+        60
+      ]
+    },
+    "attack_hit_position": "range_2"
+  },
+  {
+    "id": "skill_6095",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 1,
+    "damage": 0,
+    "hit_chance": 0,
+    "cp_cost": 200,
+    "cooldown": 15,
+    "target": "Single",
+    "description": "(Kinjutsu) Bind target with wood illusion to restrict target and reduce attack damage by 100% (2 turns).",
+    "name": "S47 Kinjutsu: Twilight Wood Binding",
     "type": "7",
     "category": "clan",
     "premium": false,
     "na": true,
     "anims": {
       "hit": [
-        39
+        60
+      ],
+      "effects": [
+        {
+          "name": "effectMc",
+          "add": 24,
+          "type": "target"
+        }
+      ]
+    },
+    "attack_hit_position": "range_3"
+  },
+  {
+    "id": "skill_6096",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 1,
+    "damage": 0,
+    "hit_chance": 0,
+    "cp_cost": 100,
+    "cooldown": 12,
+    "target": "Single",
+    "description": "(Kinjutsu) Bind target with wood illusion to restrict target and reduce attack damage by 100% (4 turns).",
+    "name": "S47 Kinjutsu: Advance Twilight Wood Binding",
+    "type": "7",
+    "category": "clan",
+    "premium": false,
+    "na": true,
+    "anims": {
+      "hit": [
+        60
+      ],
+      "effects": [
+        {
+          "name": "effectMc",
+          "add": 24,
+          "type": "target"
+        }
       ]
     },
     "attack_hit_position": "range_3"
@@ -25429,6 +26182,147 @@
     "attack_hit_position": "range_3"
   },
   {
+    "id": "skill_7042",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 40,
+    "damage": 210,
+    "hit_chance": 0,
+    "cp_cost": 850,
+    "cooldown": 21,
+    "target": "Single",
+    "description": "(Kinjutsu) Summon Emberstep Demonic attack target, user get 30% reduce damage taken for 3 turns. 8% chance to remove target positive status on every successful Emberstep Demonic attack.",
+    "name": "S20 Kinjutsu: Emberstep Demonic Execution",
+    "type": "7",
+    "category": "shadowwar",
+    "premium": false,
+    "anims": {
+      "hit": [
+        139
+      ]
+    },
+    "attack_hit_position": "range_3"
+  },
+  {
+    "id": "skill_7043",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 60,
+    "damage": 335,
+    "hit_chance": 0,
+    "cp_cost": 720,
+    "cooldown": 18,
+    "target": "Single",
+    "description": "(Kinjutsu) Summon Emberstep Demonic attack target, user get 50% reduce damage taken for 5 turns. 12% chance to remove target positive status on every successful Emberstep Demonic attack.",
+    "name": "S20 Kinjutsu: Advanced Emberstep Demonic Execution",
+    "type": "7",
+    "category": "shadowwar",
+    "premium": false,
+    "anims": {
+      "hit": [
+        139
+      ]
+    },
+    "attack_hit_position": "range_3"
+  },
+  {
+    "id": "skill_7044",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 80,
+    "damage": 0,
+    "hit_chance": 0,
+    "cp_cost": 920,
+    "cooldown": 16,
+    "target": "Single",
+    "description": "(Kinjutsu) Engulf target in 'Cosmic Flames', reduce target max HP by 8% for 3 turns, If a target already has a negative status when this jutsu is used, additionally inflicts Internal Injury for 3 turns.",
+    "name": "S21 Kinjutsu: Phoenix Breath",
+    "type": "7",
+    "category": "shadowwar",
+    "premium": false,
+    "anims": {
+      "hit": [
+        48
+      ]
+    },
+    "attack_hit_position": "range_2"
+  },
+  {
+    "id": "skill_7045",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 60,
+    "damage": 0,
+    "hit_chance": 0,
+    "cp_cost": 800,
+    "cooldown": 14,
+    "target": "All",
+    "multi_hit": true,
+    "description": "Engulf all enemies in 'Cosmic Flames', reduce all enemies max HP by 12% for 3 turns, If a target already has a negative status when this jutsu is used, additionally inflicts Internal Injury for 3 turns.",
+    "name": "S21 Kinjutsu: Advanced Phoenix Breath",
+    "type": "7",
+    "category": "shadowwar",
+    "premium": false,
+    "anims": {
+      "hit": [
+        48
+      ]
+    },
+    "attack_hit_position": "range_2"
+  },
+  {
+    "id": "skill_7046",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 60,
+    "damage": 450,
+    "hit_chance": 0,
+    "cp_cost": 500,
+    "cooldown": 13,
+    "target": "Single",
+    "description": "(Kinjutsu) Remove all negative status from user. If this skill damage exceed 1500, target positive status will be removed and reduce target agility by 85.",
+    "name": "S22 Kinjutsu: Flash Thorned Strike",
+    "type": "7",
+    "category": "shadowwar",
+    "premium": false,
+    "na": true,
+    "anims": {
+      "hit": [
+        48
+      ]
+    },
+    "attack_hit_position": "range_3"
+  },
+  {
+    "id": "skill_7047",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 80,
+    "damage": 600,
+    "hit_chance": 0,
+    "cp_cost": 350,
+    "cooldown": 11,
+    "target": "Single",
+    "description": "(Kinjutsu) Remove all negative status from user. If this skill damage exceed 1500, target positive status will be removed and reduce target agility by 100.",
+    "name": "S22 Kinjutsu: Advanced Flash Thorned Strike",
+    "type": "7",
+    "category": "shadowwar",
+    "premium": false,
+    "na": true,
+    "anims": {
+      "hit": [
+        48
+      ]
+    },
+    "attack_hit_position": "range_3"
+  },
+  {
     "id": "skill_8001",
     "price_tokens": 0,
     "buyable": false,
@@ -25861,7 +26755,6 @@
     "type": "6",
     "category": "crew",
     "premium": false,
-    "na": true,
     "anims": {
       "hit": [
         46
@@ -25879,14 +26772,12 @@
     "hit_chance": 0,
     "cp_cost": 10,
     "cooldown": 14,
-    "target": "All",
-    "multi_hit": true,
-    "description": "(Kinjutsu) Clear all target's postive status and decrease target's rate to critical, dodge, combustion, purify and reactive force by 30% (4 turns).",
+    "target": "Single",
+    "description": "(Kinjutsu) Clear target postive status and decrease target's rate to critical, dodge, combustion, purify and reactive force by 30% (4 turns).",
     "name": "S14 Kinjutsu: Arrow of Tide",
     "type": "6",
     "category": "crew",
     "premium": false,
-    "na": true,
     "anims": {
       "hit": [
         65
@@ -25907,13 +26798,85 @@
     "target": "Single",
     "description": "(Kinjutsu) Target gains negative status 'Restriction' for 4 turns.",
     "name": "S15 Kinjutsu: Frozen Lazer",
-    "type": "6",
+    "type": "7",
     "category": "crew",
     "premium": false,
     "na": true,
     "anims": {
       "hit": [
         52
+      ]
+    },
+    "attack_hit_position": "range_3"
+  },
+  {
+    "id": "skill_8021",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 1,
+    "damage": 430,
+    "hit_chance": 0,
+    "cp_cost": 10,
+    "cooldown": 10,
+    "target": "Single",
+    "description": "(Kinjutsu) Reduce target's attack damage by 80% in 4 turns.",
+    "name": "S16 Kinjutsu: Umbra Fist",
+    "type": "6",
+    "category": "crew",
+    "premium": false,
+    "na": true,
+    "anims": {
+      "hit": [
+        40
+      ]
+    },
+    "attack_hit_position": "range_3"
+  },
+  {
+    "id": "skill_8022",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 1,
+    "damage": 0,
+    "hit_chance": 0,
+    "cp_cost": 250,
+    "cooldown": 12,
+    "target": "Single",
+    "description": "(Kinjutsu) Increase all damage done by 60% to all attacks next turn. Inflict target with 'Blind' status by 40% for 3 turns.",
+    "name": "S17 Kinjutsu: Sunrising",
+    "type": "7",
+    "category": "crew",
+    "premium": false,
+    "na": true,
+    "anims": {
+      "hit": [
+        63
+      ]
+    },
+    "attack_hit_position": "meele_4"
+  },
+  {
+    "id": "skill_8023",
+    "price_tokens": 0,
+    "buyable": false,
+    "price_gold": 0,
+    "level": 1,
+    "damage": 0,
+    "hit_chance": 0,
+    "cp_cost": 800,
+    "cooldown": 16,
+    "target": "Single",
+    "description": "(Kinjutsu) Summon a demon hand and clench target, stun target for 4 turns.",
+    "name": "S18 Kinjutsu: Devil Grip",
+    "type": "7",
+    "category": "crew",
+    "premium": false,
+    "na": true,
+    "anims": {
+      "hit": [
+        70
       ]
     },
     "attack_hit_position": "range_3"
